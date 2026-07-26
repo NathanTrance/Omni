@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio Captioning Demo</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #111; color: #ddd; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { position: sticky; top: 0; background: #1a1a2e; z-index: 2; padding: 10px 8px;
+       text-align: left; border-bottom: 2px solid #444; white-space: nowrap; }
+  td { padding: 8px; vertical-align: top; border-bottom: 1px solid #333; }
+  tr:hover { background: #1e1e30; }
+  audio { width: 160px; height: 28px; }
+  .code { font-size: 11px; color: #888; max-width: 220px; word-break: break-all; }
+  .gt { font-size: 12px; line-height: 1.5; }
+  .gt strong { color: #aaa; }
+  .gt .tag { display: inline-block; background: #2a2a4a; padding: 1px 6px; border-radius: 3px;
+             margin: 1px; font-size: 11px; }
+  .caption { font-size: 12px; white-space: pre-wrap; max-width: 320px; line-height: 1.4;
+            overflow: hidden; text-overflow: ellipsis; }
+  .model-name { font-size: 10px; color: #888; text-transform: uppercase; letter-spacing: .5px; }
+  .metrics { margin: 10px; color: #aaa; font-size: 13px; }
+  .filters { position: sticky; top: 0; background: #1a1a2e; z-index: 3; padding: 10px;
+             display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+             border-bottom: 1px solid #333; }
+  .filters select, .filters input, .filters button { padding: 6px 10px; background: #222;
+    color: #ddd; border: 1px solid #444; border-radius: 4px; font-size: 13px; }
+  .filters button { cursor: pointer; background: #3a3a6a; }
+  .filters button:hover { background: #4a4a8a; }
+  .cols-bar { position: sticky; top: 47px; background: #1a1a2e; z-index: 2; padding: 6px 10px;
+              display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+              border-bottom: 1px solid #333; font-size: 12px; }
+  .cols-bar label { cursor: pointer; display: flex; align-items: center; gap: 3px; white-space: nowrap; }
+  .cols-bar label:hover { color: #fff; }
+  .cols-bar input[type=checkbox] { accent-color: #3a3a6a; }
+  .cols-bar .sep { color: #555; margin: 0 4px; }
+  .cols-bar .toggle-all { color: #8af; cursor: pointer; font-size: 11px; }
+  th.hidden, td.hidden { display: none; }
+</style>
+</head>
+<body>
+
+<div class="filters">
+  <span style="font-weight:bold;color:#fff">Audio Captioning Demo</span>
+  <select id="emotion">
+    <option value="">All emotions</option>
+  </select>
+  <input type="text" id="search" placeholder="Search text..." style="width:200px">
+  <button onclick="applyFilters()">Filter</button>
+  <span id="count" style="margin-left:auto;color:#888"></span>
+</div>
+
+<div class="cols-bar" id="cols-bar" style="display:none">
+  <span style="color:#888">Columns:</span>
+  <span class="toggle-all" onclick="toggleAll(true)">all</span>
+  <span class="sep">|</span>
+  <span class="toggle-all" onclick="toggleAll(false)">none</span>
+  <span class="sep">|</span>
+</div>
+
+<table id="table">
+  <thead><tr id="header-row"></tr></thead>
+  <tbody id="body"></tbody>
+</table>
+
+<div class="metrics" id="footer"></div>
+
+<script>
+let _data = [];
+let _allModels = [];
+let _visible = new Set();
+
+const GT_FIELDS = ["giới tính","độ tuổi","vùng miền giọng nói","phân loại phong cách","cảm xúc chính","cảm xúc phụ"];
+
+async function load() {
+  try {
+    const resp = await fetch("/samples");
+    _data = await resp.json();
+    _allModels = _data.all_models;
+    _allModels.forEach(m => _visible.add(m));
+    buildColumnToggles();
+    collectEmotions();
+    render();
+    document.getElementById("footer").textContent =
+      `${_data.samples.length} samples · ${_allModels.length} model columns`;
+  } catch (err) {
+    document.getElementById("body").innerHTML =
+      `<tr><td colspan="99" style="color:red;padding:20px">Error: ${err}</td></tr>`;
+  }
+}
+
+function buildColumnToggles() {
+  const bar = document.getElementById("cols-bar");
+  _allModels.forEach(name => {
+    const label = document.createElement("label");
+    const cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.checked = true;
+    cb.dataset.model = name;
+    cb.onchange = () => toggleColumn(name, cb.checked);
+    label.appendChild(cb);
+    label.appendChild(document.createTextNode(name));
+    bar.appendChild(label);
+  });
+  bar.style.display = "flex";
+}
+
+function toggleColumn(name, show) {
+  if (show) _visible.add(name); else _visible.delete(name);
+  document.querySelectorAll(`[data-model="${CSS.escape(name)}"]`).forEach(el => {
+    el.classList.toggle("hidden", !show);
+  });
+}
+
+function toggleAll(show) {
+  _allModels.forEach(name => {
+    _visible[show ? "add" : "delete"](name);
+  });
+  document.querySelectorAll("#cols-bar input[type=checkbox]").forEach(cb => {
+    cb.checked = show;
+  });
+  _allModels.forEach(name => {
+    document.querySelectorAll(`[data-model="${CSS.escape(name)}"]`).forEach(el => {
+      el.classList.toggle("hidden", !show);
+    });
+  });
+}
+
+function render(samples) {
+  if (!samples) samples = _data.samples;
+  renderHeader();
+  renderRows(samples);
+  document.getElementById("count").textContent = `Showing ${samples.length} samples`;
+}
+
+function renderHeader() {
+  const hdr = document.getElementById("header-row");
+  let cols = `<th>#</th><th>Audio</th><th>Code</th><th>Ground Truth</th>`;
+  _allModels.forEach(name => {
+    cols += `<th data-model="${escAttr(name)}" class="${_visible.has(name) ? '' : 'hidden'}">${name}</th>`;
+  });
+  hdr.innerHTML = cols;
+}
+
+function renderRows(samples) {
+  const tbody = document.getElementById("body");
+  tbody.innerHTML = "";
+  samples.forEach((s, i) => {
+    let cells = `<td>${i + 1}</td>`;
+    cells += `<td><audio controls src="${s.audio_url}"></audio></td>`;
+    cells += `<td class="code">${s.code}</td>`;
+    cells += `<td class="gt">` + GT_FIELDS.map(k =>
+      `<div><strong>${k}:</strong> <span class="tag">${esc(s.gt[k]) || "-"}</span></div>`
+    ).join("") + `</td>`;
+    _allModels.forEach(name => {
+      const text = esc(s.models[name] || "");
+      cells += `<td class="caption${_visible.has(name) ? '' : ' hidden'}" data-model="${escAttr(name)}"><div class="model-name">${name}</div>${text || "<i>—</i>"}</td>`;
+    });
+    tbody.innerHTML += `<tr>${cells}</tr>`;
+  });
+}
+
+function esc(s) {
+  if (!s) return "";
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function escAttr(s) {
+  return String(s).replace(/"/g,'&quot;').replace(/&/g,'&amp;');
+}
+
+function collectEmotions() {
+  const sel = document.getElementById("emotion");
+  const set = new Set();
+  _data.samples.forEach(s => {
+    ["cảm xúc chính","cảm xúc phụ"].forEach(k => {
+      if (s.gt[k]) set.add(s.gt[k]);
+    });
+  });
+  [...set].sort().forEach(v => { sel.innerHTML += `<option>${v}</option>`; });
+}
+
+function applyFilters() {
+  const emotion = document.getElementById("emotion").value;
+  const search = document.getElementById("search").value.toLowerCase();
+  let filtered = _data.samples;
+  if (emotion) {
+    filtered = filtered.filter(s => s.gt["cảm xúc chính"] === emotion || s.gt["cảm xúc phụ"] === emotion);
+  }
+  if (search) {
+    filtered = filtered.filter(s => {
+      const haystack = (s.code + " " + JSON.stringify(s.gt) + " " + JSON.stringify(s.models)).toLowerCase();
+      return haystack.includes(search);
+    });
+  }
+  render(filtered);
+}
+
+load();
+</script>
+</body>
+</html>

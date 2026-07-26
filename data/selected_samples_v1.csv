@@ -1,0 +1,879 @@
+id,round,code,path,content,status,total_users,reviewer_id,updated_at,prepared_at,transcripted,text1,text2,duration,transcripter_id,transcript_content,scripted_at,reviewed_at,checked_at,review_wer,reasonMessage,admin_review,review_old,trans_old,content_old,store_type,qwen3.5-omni-plus-caption,qwen3.5-omni-plus-realtime-caption,qwen-omni-turbo-caption,qwen3-omni-flash-caption,qwen2.5-omni-7b-caption,qwen3.5-omni-flash-caption,gemini-2.5-flash-caption
+12362907,53,UCbq8aOyj9ZtIqcD-0MwG1fQ_X0nJUz58-Zg-00047_pseu-buonba_sub00314615-00457090_t00406330-00416962_00017,audio/260630_emo_2/Bac/X0nJUz58-Zg_00314615_00457090/X0nJUz58-Zg_00314615_00457090_00314615_00457090/UCbq8aOyj9ZtIqcD-0MwG1fQ_X0nJUz58-Zg-00047_pseu-buonba_sub00314615-00457090_t00406330-00416962_00017.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""buồn bã"", ""cảm xúc phụ"": ""hạnh phúc"", ""note"": """"}",2,0,11872.0,2026-07-07 16:36:16,,,,,10.63,11732,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Buồn bã"",
+  ""cảm xúc phụ"": ""Hạnh phúc"",
+  ""note"": """"
+}",2026-07-07 15:53:08,2026-07-07 16:36:16,,0.0,,0,,,,,"Đây là âm thanh của một người phụ nữ lớn tuổi đang nói chuyện bằng tiếng Việt.
+
+Giọng bà trầm, ấm và có phần run run, thể hiện rõ độ tuổi cao. Bà kể về cuộc sống thường ngày của mình với một giọng điệu chân thành, thật thà và bình dị. Nội dung câu chuyện xoay quanh việc đi chợ, bà chia sẻ rằng mình không có nhiều tiền để mua thịt mà chủ yếu ăn rau, đôi khi còn được người khác cho.
+
+Âm thanh nền rất yên tĩnh, gần như không có tạp âm, giúp tập trung hoàn toàn vào lời kể của người phụ nữ. Tổng thể, đoạn âm thanh mang lại cảm giác mộc mạc, giản dị và gợi lên hình ảnh về một cuộc sống khó khăn nhưng vẫn tràn đầy sự chân chất.",,"Đây là một đoạn ghi âm tiếng Việt, có thể được sử dụng trong các ứng dụng như trợ lý ảo hoặc hệ thống nhận dạng giọng nói.","Âm thanh trong đoạn ghi âm này là **giọng nói của một người phụ nữ, có thể ở độ tuổi trung niên hoặc lớn tuổi, nói bằng tiếng Việt với giọng địa phương (có thể là giọng miền Bắc hoặc miền Trung)**. Cô ấy đang kể lại một tình huống đời thường: đi chợ, không có tiền mua thịt nên chỉ mua khi thấy rẻ, còn chủ yếu ăn rau, và rau thì thường được người khác mang cho.
+
+**Đặc điểm âm thanh:**
+
+- **Giọng nói:** Nam tính nhẹ, có chút rung, giọng trầm, chậm rãi, mang tính chất kể chuyện đời thường, gần gũi, có thể hơi mệt mỏi hoặc than thở nhẹ.
+- **Ngữ điệu:** Tự nhiên, không cứng nhắc, có dấu hiệu ngắt nghỉ, lặp lại từ (“con”, “con cũng không có tiền mua thịt đâu, con chỉ…”) — cho thấy sự chân thành, gần gũi, có thể là đang nói chuyện với người thân hoặc người quen.
+- **Chất lượng âm thanh:** Ghi âm có thể là từ điện thoại hoặc thiết bị ghi âm phổ thông — có chút nhiễu nền nhẹ, không rõ ràng như thu âm studio. Có thể nghe thấy tiếng ồn nền rất nhỏ (như tiếng động vật, tiếng gió, hoặc tiếng người nói sau), nhưng không làm ảnh hưởng đến việc nghe rõ lời nói.
+- **Không có nhạc nền hay hiệu ứng âm thanh đặc biệt** — chỉ là giọng nói thuần túy, không có sự can thiệp âm thanh.
+
+**Tóm lại:** Đây là một đoạn ghi âm giọng nói đời thường, mang tính chất kể chuyện, có thể là một cuộc trò chuyện hoặc ghi chép lại lời kể của một người phụ nữ về cuộc sống hàng ngày, với giọng nói chân thật, có chút mệt mỏi nhưng vẫn bình thản, gần gũi. Không có yếu tố âm nhạc hay hiệu ứng, chỉ là âm thanh tự nhiên của cuộc sống.
+
+Nếu bạn cần phân tích thêm về ngữ âm, ngữ điệu, hoặc ngữ cảnh xã hội — mình có thể hỗ trợ sâu hơn!","Đây là một đoạn ghi âm tiếng Việt, có thể được sử dụng trong các ứng dụng như trợ lý ảo hoặc hệ thống nhận dạng giọng nói.","Đoạn âm thanh này là một cuộc trò chuyện ngắn giữa hai người, trong đó **một phụ nữ lớn tuổi đang kể về thói quen sinh hoạt và cách chi tiêu của mình**.
+
+Dưới đây là những đặc điểm nổi bật về âm thanh:
+
+*   **Giọng nói:** Giọng nữ trầm, ấm, mang chất giọng của người lớn tuổi. Cách nói chuyện tự nhiên, chân thành, có chút bần thần và khiêm tốn khi đề cập đến việc khó khăn về tài chính (""không có tiền mua thịt"").
+*   **Nội dung:** Bà kể rằng bà chủ yếu ăn rau vì không có tiền mua thịt, chỉ thỉnh thoảng mới mua. Việc thiếu thốn còn được bù đắp nhờ sự giúp đỡ của người khác (có người mua hộ hoặc mang đồ đến cho).
+*   **Âm nhạc nền:** Có một bản nhạc nền nhẹ nhàng, du dương với tiếng đàn piano, tạo nên một không khí yên bình, tĩnh lặng và đôi phần buồn man mác, làm nổi bật tâm trạng của nhân vật.
+*   **Chất lượng âm thanh:** Âm thanh khá rõ ràng, dễ nghe, với tiếng người và nhạc nền được phối hợp hài hòa.",Đây là giọng nói của một người phụ nữ nói tiếng Việt.
+12339682,53,UCrS7tv883mVqv07HKgVuwAA_Ay4t2tJLskQ-00264_pseu-tucgian_sub02144708-02249840_t02244592-02249840_00020,audio/260630_emo_1/Nam/Ay4t2tJLskQ_02144708_02249840/Ay4t2tJLskQ_02144708_02249840_02144708_02249840/UCrS7tv883mVqv07HKgVuwAA_Ay4t2tJLskQ-00264_pseu-tucgian_sub02144708-02249840_t02244592-02249840_00020.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""buồn bã"", ""cảm xúc phụ"": ""trung tính"", ""note"": """"}",2,0,12069.0,2026-07-03 16:20:10,,,,,5.25,11921,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Buồn bã"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",2026-07-03 14:03:16,2026-07-03 16:20:10,,0.0,,0,,,,,"Đây là âm thanh của một người phụ nữ đang khóc lóc và than trách trong đau khổ, tuyệt vọng.
+
+Giọng nói của cô ấy run rẩy, nghẹn ngào và đứt quãng vì xúc động mạnh. Nội dung lời nói là một sự buộc tội đầy cay đắng, cho rằng người nghe đã vì ""người đàn bà đó"" và ""đứa con hoang đó"" mà phản bội, ruồng bỏ gia đình.
+
+Bối cảnh âm thanh gợi lên một cuộc đối đầu kịch tính, đầy nước mắt và bi kịch trong một bộ phim hoặc vở kịch.",,Âm thanh này là tiếng của một con vịt đang gáy.,"Âm thanh trong đoạn văn bạn cung cấp **không phải là âm thanh thực tế** (như tiếng nói, tiếng nhạc, tiếng động vật...), mà là **một đoạn văn bản mô tả cảm xúc, lời nói hoặc hành động trong một tình huống kịch tính, đầy cảm xúc** — cụ thể là lời trách móc, phẫn nộ hoặc lên án từ một người (có thể là nam giới) đối với một người phụ nữ và đứa trẻ.
+
+Tuy nhiên, nếu bạn đang hỏi về **âm thanh mà đoạn văn này gợi lên trong tâm trí người nghe**, thì có thể mô tả như sau:
+
+---
+
+🔊 **Mô tả âm thanh (theo cảm xúc và ngữ cảnh):**
+
+> *“Anh vì người đàn bà đó, vì đứa con hoang đó mà phụ rẫy gia đình này!”*
+
+→ **Âm thanh này gợi lên một giọng nói đầy phẫn nộ, gắt gỏng, có thể là tiếng nói lớn, vang vọng trong không gian nhỏ (như trong nhà, trong phòng), với giọng trầm, chát chúa, đầy tức giận và đau khổ.**
+
+- **Giọng nói:** Có thể là nam giới, lớn tuổi hoặc đang trong cơn bùng nổ cảm xúc.
+- **Tốc độ:** Nhanh, dồn dập, không ngắt quãng — như một lời trách móc không thể kiềm chế.
+- **Ngữ điệu:** Cao trào, nhấn mạnh từ “vì”, “đó”, “phụ rẫy”, “gia đình này” — thể hiện sự phẫn uất, cảm giác bị phản bội.
+- **Âm thanh nền:** Có thể có tiếng thở dốc, tiếng đập bàn, hoặc tiếng bước chân đi lại — nếu đây là cảnh quay phim hoặc kịch bản.
+
+---
+
+📌 **Tóm lại:**
+
+> **Âm thanh này không phải là âm thanh vật lý, mà là âm thanh cảm xúc — một tiếng nói giận dữ, phẫn nộ, đầy nước mắt và sự tổn thương, được phát ra trong một gia đình đang rạn nứt vì sự lựa chọn của một người phụ nữ và đứa trẻ “hoang” — một sự kiện khiến người nói cảm thấy bị phản bội và bỏ rơi.**
+
+Nếu bạn đang muốn **tạo âm thanh thực tế** (như file âm thanh, giọng nói, hiệu ứng), thì cần mô tả rõ hơn:  
+→ Bạn muốn **giọng nam hay nữ?**  
+→ **Cảm xúc cụ thể?** (giận dữ, đau khổ, tuyệt vọng, hối hận...)  
+→ **Bối cảnh?** (trong nhà, ngoài trời, trong phim, trong kịch nói...)
+
+---
+
+Nếu bạn muốn mình **viết lại đoạn này thành kịch bản thoại có âm thanh**, hoặc **tạo file âm thanh mô phỏng**, hãy cho mình biết thêm nhé!",Âm thanh này là tiếng của một con vịt đang gáy.,"Đoạn âm thanh này là một lời nói đầy cảm xúc của một người phụ nữ, có thể thấy rõ sự uất hận và phẫn nộ.
+
+**Chi tiết mô tả:**
+
+*   **Nội dung:** Người phụ nữ đang trách móc ai đó (có lẽ là chồng) vì đã phản bội gia đình để theo đuổi một người phụ nữ khác (""người đàn bà đó"") và đứa con ngoài giá thú (""đứa con hoang"").
+*   **Giọng nói:** Giọng nói cao, run rẩy, thể hiện sự tức giận tột độ xen lẫn với nỗi đau khổ và tuyệt vọng. Cách phát âm nhấn mạnh vào các từ như ""phụ rẫy"" (phản bội), cho thấy đây là điểm then chốt của sự oán trách.
+*   **Không khí:** Không gian xung quanh yên tĩnh, không có tiếng ồn nền, khiến lời nói trở nên cô độc và càng thêm bi kịch. Âm thanh tạo ra một bầu không khí căng thẳng, đau đớn và đầy mâu thuẫn nội tâm.","Âm thanh này có giọng nói, cụ thể là giọng nữ đang nói chuyện với sắc thái căng thẳng hoặc tức giận, với câu nói: ""Anh giết người đàn bà đó, giết đứa con hoang đó, mà phụ rẫy gia đình này."""
+12354618,53,UCWyvaYis1Cp_C4CYDKZg7CQ_swZ6FqDqf-I-00061_pseu-khochiu_sub00607514-00653161_t00622465-00632776_00001,audio/260703_emo_1/Bac/swZ6FqDqf-I_00607514_00653161/swZ6FqDqf-I_00607514_00653161_00607514_00653161/UCWyvaYis1Cp_C4CYDKZg7CQ_swZ6FqDqf-I-00061_pseu-khochiu_sub00607514-00653161_t00622465-00632776_00001.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""chán nản"", ""cảm xúc phụ"": ""chán nản"", ""note"": """"}",2,0,11894.0,2026-07-05 16:28:19,,,,,10.31,11798,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Chán nản"",
+  ""cảm xúc phụ"": ""Chán nản"",
+  ""note"": """"
+}",2026-07-05 09:18:30,2026-07-05 16:28:19,,0.0,,0,,,,,"Đây là một đoạn âm thanh hài hước, có thể được trích từ một chương trình giải trí trên truyền hình hoặc radio.
+
+Mô tả chi tiết:
+
+*   **Giọng nói:** Âm thanh chính là giọng của một người phụ nữ trẻ, nói chuyện với giọng điệu vui vẻ, tinh nghịch và hơi khoe khoang.
+*   **Nội dung:** Cô ấy đang kể một câu chuyện hài về việc đã ""chốt"" với một người tên Hiếu rằng sẽ nấu món ""cám lợn"" trong suốt một năm để trị dứt điểm bệnh ""râu mép"" (mà cô gọi vui là ""rìa mép sợ cám lợn""). Cách dùng từ và nội dung câu chuyện mang tính chất đùa cợt, gây cười.
+*   **Hiệu ứng âm thanh:**
+    *   Xuyên suốt đoạn nói có tiếng cười khúc khích của nhiều người ở nền, tạo nên không khí vui nhộn của một khán phòng hoặc trường quay.
+    *   Ngay sau khi cô gái kết thúc câu chuyện bằng một câu cảm thán (""Tổ ơi là tổ""), một hiệu ứng âm thanh hài hước dạng kèn trượt (trombone slide) vang lên, nhấn mạnh sự bất ngờ và tính chất gây cười của tình huống.",,Đó là tiếng cười của một người phụ nữ và tiếng gáy của một con gà.,"Âm thanh trong đoạn này là **tiếng nói của một người phụ nữ trẻ**, giọng nhẹ nhàng, có chút **chất giọng miền Bắc** (có thể nghe thấy từ “thế ạ”, “chứ”, “nha”), đang nói chuyện **vui vẻ, thân mật, có chút đùa cợt hoặc châm biếm nhẹ nhàng**.
+
+Cụ thể:
+
+- **Giọng nói**: Nữ, trẻ, giọng ngọt ngào, có chút **nghẹn ngào hoặc cười khúc khích** ở cuối câu, cho thấy sự **hài hước hoặc lúng túng**.
+- **Ngữ điệu**: Nói chậm rãi, có chút **chất giọng “nói chuyện riêng”**, gần gũi, như đang nói chuyện với người quen hoặc người yêu.
+- **Phát âm**: Rõ ràng, có chút **ngữ điệu miền Bắc** (ví dụ: “em biết ơn anh Hiếu mãi”, “chứ”, “nha”).
+- **Có thêm âm thanh phụ**: Có thể nghe thấy **tiếng cười nhẹ hoặc tiếng thở dài** ở cuối đoạn, tạo cảm giác **thân mật, vui vẻ, có chút “chọc ghẹo”**.
+- **Không có âm thanh nền**: Không có nhạc, không có tiếng ồn, chỉ là **giọng nói thuần túy**, có thể là **ghi âm điện thoại hoặc quay video**.
+
+👉 **Tóm lại**: Đây là **âm thanh giọng nói của một cô gái trẻ đang nói chuyện vui vẻ, thân mật, có chút đùa cợt hoặc châm biếm nhẹ nhàng với một người đàn ông tên “anh Hiếu”**, trong bối cảnh có thể là **tình cảm, tình bạn hoặc tình yêu**, và có **giọng cười nhẹ ở cuối**, tạo cảm giác **ấm áp, gần gũi và hài hước**.
+
+*(Lưu ý: Đoạn văn có thể là một phần của một cuộc trò chuyện, video hài, hoặc tình huống đời thường, và có thể có yếu tố “châm biếm” hoặc “chọc ghẹo” trong cách nói — đặc biệt là câu “sẽ nấu cám lợn cho một năm để cho rệp sợi không mọc được nữa” — có thể là một cách nói đùa, không thật sự nghiêm túc.)*",Đó là tiếng cười của một người phụ nữ và tiếng gáy của một con gà.,"Âm thanh này là một đoạn hội thoại ngắn bằng tiếng Việt giữa hai người phụ nữ, được ghi âm trong một không gian kín có chất lượng âm thanh khá tốt.
+
+Dưới đây là mô tả chi tiết:
+
+*   **Nội dung:** Một người phụ nữ đang kể lại một câu chuyện với giọng điệu hóm hỉnh và đầy cảm xúc. Cô ấy nói về việc đã ""chốt"" với một người tên Hiếu sẽ nấu ""cơm lợn"" cho cô ấy trong suốt một năm để khiến cô ấy sợ đến mức không bao giờ ăn được nữa. Câu chuyện mang tính hài hước và hơi kịch tính.
+*   **Giọng nói:** Giọng của người kể chuyện rất rõ ràng, sinh động và có nhiều sắc thái biểu cảm, từ ngạc nhiên (""Thế à?"") đến vui vẻ và tự tin khi kể về kế hoạch ""trả thù"".
+*   **Âm thanh nền:** Có những tiếng cười khúc khích nhỏ của ít nhất một người khác (có thể là người thứ ba hoặc chính người nghe), tạo nên không khí vui vẻ, thân mật như một cuộc trò chuyện giữa bạn bè.
+*   **Kết thúc:** Đoạn audio kết thúc đột ngột với một âm thanh điện tử dạng bíp, giống như tiếng báo lỗi hoặc bị ngắt quãng, làm gián đoạn câu chuyện một cách bất ngờ.","Âm thanh này chủ yếu là tiếng người nói chuyện (tiếng Việt), sau đó có tiếng cười của phụ nữ và một tiếng nhạc nền vui nhộn kèm theo."
+12308447,53,UC9eql_22XcCOt3d34jSpXKw_stbQGfBn9SU-00009_pseu-khochiu_sub320-7-349-2_t328-0-334-9_00001,audio/260626_emo_2/Bac/stbQGfBn9SU_320-7_349-2/stbQGfBn9SU_320-7_349-2_320-7_349-2/UC9eql_22XcCOt3d34jSpXKw_stbQGfBn9SU-00009_pseu-khochiu_sub320-7-349-2_t328-0-334-9_00001.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""chán nản"", ""cảm xúc phụ"": ""buồn bã"", ""note"": """"}",2,0,11870.0,2026-06-28 01:15:06,,,,,6.92,11727,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Chán nản"",
+  ""cảm xúc phụ"": ""Buồn bã"",
+  ""note"": """"
+}",2026-06-27 11:43:38,2026-06-28 01:15:06,,0.0,,0,,,,,"Đây là một đoạn âm thanh ngắn với các đặc điểm sau:
+
+*   **Giọng nói:** Âm thanh chính là giọng của một người phụ nữ trẻ, nói bằng tiếng Việt.
+*   **Nội dung:** Cô ấy đang tâm sự về chuyện tình cảm, cụ thể là than phiền rằng bạn trai của mình dạo này hơi ""nhạt nhẽo"" khiến tâm trạng cô không được tốt.
+*   **Âm nhạc nền:** Có một bản nhạc nhẹ nhàng, du dương đang phát ở nền, tạo nên một không khí tâm tình, có phần buồn bã phù hợp với nội dung câu chuyện.
+*   **Không gian:** Chất lượng âm thanh cho thấy đây có thể là một đoạn ghi âm trong nhà hoặc trong một không gian yên tĩnh, tập trung vào lời nói của nhân vật.",,"Đây là một đoạn ghi âm của một người phụ nữ đang nói tiếng Việt với giọng điệu buồn bã và cảm thấy không tốt về tình trạng hiện tại của mình, trong khi đó có nhạc nền nhẹ nhàng.","Âm thanh trong đoạn này là **giọng nói của một người phụ nữ trẻ**, đang chia sẻ cảm xúc cá nhân một cách nhẹ nhàng, có phần buồn bã hoặc lo lắng. Cô ấy nói bằng tiếng Việt, giọng mềm, chậm rãi, mang cảm giác chân thành và hơi thở dài — như đang tâm sự hoặc than thở.
+
+**Cụ thể:**
+
+- **Giọng nói:** Nữ, trẻ, giọng nhẹ, có thể nghe thấy chút rung cảm hoặc nghẹn ngào nhẹ ở cuối câu, cho thấy tâm trạng không vui.
+- **Ngữ điệu:** Thả lỏng, không căng thẳng, nhưng có sự trầm lắng — phù hợp với việc chia sẻ chuyện tình cảm.
+- **Nội dung:** Cô ấy nói về việc **tâm trạng không tốt**, do **bạn trai “nhạt nhẽo”** — một cách diễn đạt rất đời thường, gần gũi, mang tính cá nhân.
+- **Âm thanh nền:** Không có nhạc hay hiệu ứng đặc biệt — chỉ là giọng nói thuần túy, có thể là ghi âm từ điện thoại hoặc máy quay đơn giản. Không có tiếng ồn nền rõ rệt, nên tập trung vào lời nói.
+
+👉 **Tóm lại:** Đây là một đoạn **giọng nói tự sự** — nhẹ nhàng, chân thành, mang tính tâm tình, thể hiện sự buồn bã hoặc thất vọng trong mối quan hệ. Không có âm thanh khác ngoài giọng nói, nên cảm giác rất “gần gũi”, như đang nghe một người bạn tâm sự.
+
+Nếu bạn đang hỏi để mô tả âm thanh cho mục đích kỹ thuật (như phân tích âm thanh, xử lý tín hiệu, hay tạo hiệu ứng), thì đây là **âm thanh giọng nói con người, tần số trung bình, không có nhiễu, chất lượng trung bình đến cao tùy thiết bị ghi âm**.
+
+Nếu bạn hỏi để mô tả cảm xúc — thì đây là **âm thanh của sự buồn bã, nhẹ nhàng, có chút chán nản trong tình cảm**.","Đây là một đoạn ghi âm của một người phụ nữ đang nói tiếng Việt với giọng điệu buồn bã và cảm thấy không tốt về tình trạng hiện tại của mình, trong khi đó có nhạc nền nhẹ nhàng.","Đoạn âm thanh này là một cuộc trò chuyện ngắn giữa hai người, được ghi lại trong môi trường có nhạc nền.
+
+**Tóm tắt nội dung:**
+Một cô gái đang tâm sự với một người đàn ông (được gọi là ""anh"") rằng tâm trạng của cô không tốt vì bạn trai của cô ấy dạo này có vẻ hơi nhạt nhẽo.
+
+**Mô tả chi tiết về âm thanh:**
+
+*   **Giọng nói:** Giọng nữ chính rõ ràng, ở trung bình, mang sắc thái than thở và có chút buồn bã, phù hợp với nội dung câu chuyện. Có thể nghe thấy một tiếng ""à"" ngập ngừng, cho thấy cô ấy đang suy nghĩ hoặc do dự trước khi nói.
+*   **Nhạc nền:** Có một bản nhạc piano nhẹ nhàng, du dương nhưng mang giai điệu buồn, đóng vai trò làm nền để tăng thêm cảm xúc cho cuộc trò chuyện. Âm lượng của nhạc nhỏ hơn giọng nói nên không gây khó khăn khi nghe.
+*   **Không gian:** Âm thanh có độ vang nhẹ, gợi ý rằng cuộc trò chuyện diễn ra trong một căn phòng có kích thước vừa phải, có thể là quán cà phê hoặc một không gian sống riêng tư.","Âm thanh này có:
+
+1.  **Giọng nói nữ:** Một giọng nữ đang nói chuyện bằng tiếng Việt. Giọng nói có vẻ trầm lắng, nhẹ nhàng, truyền tải cảm giác buồn bã hoặc suy tư.
+2.  **Nhạc nền:** Có nhạc nền nhẹ nhàng, giai điệu chậm và hơi buồn (melancholic). Nhạc cụ có thể là đàn piano hoặc nhạc cụ điện tử tạo không khí êm dịu, nhưng u hoài.
+
+Tổng thể, âm thanh tạo ra một không khí tĩnh lặng, có phần u sầu hoặc trầm tư, với giọng nói nữ ở tiền cảnh và nhạc nền bổ trợ cho cảm xúc đó."
+12354351,53,UCh7ddaTZv-x2VfFe-u5p5Sg_Paok2wrawKQ-00046_pseu-haohung_sub00299360-00352229_t00340366-00350474_00005,audio/260703_emo_1/Bac/Paok2wrawKQ_00275735_00352229/Paok2wrawKQ_00275735_00352229_00299360_00352229/UCh7ddaTZv-x2VfFe-u5p5Sg_Paok2wrawKQ-00046_pseu-haohung_sub00299360-00352229_t00340366-00350474_00005.wav,"{ ""giới tính"": ""nam"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""hào hứng"", ""cảm xúc phụ"": ""hào hứng"", ""note"": """"}",2,0,11894.0,2026-07-05 16:15:56,,,,,10.11,11798,"{
+  ""giới tính"": ""nam"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Hào hứng"",
+  ""cảm xúc phụ"": ""Hào hứng"",
+  ""note"": """"
+}",2026-07-04 16:44:38,2026-07-05 16:15:56,,0.0,,0,,,,,"Đây là âm thanh của một đoạn hội thoại ngắn giữa hai người, có vẻ như là một cặp đôi đang ở trong nhà hàng hoặc quán ăn.
+
+Nội dung cuộc trò chuyện như sau:
+*   Người nam nói với người nữ (mà anh ta gọi là ""em yêu"") rằng nơi này không phù hợp với họ và đề nghị đi ăn chỗ khác vì anh ấy đói lắm rồi.
+*   Người nữ đồng ý (""Ừ"").
+*   Sau đó, cả hai cùng chào tạm biệt ai đó và rời đi.
+
+Âm thanh nền cho thấy họ đang ở một nơi công cộng, có thể nghe thấy tiếng ồn ào nhẹ của những người xung quanh.",,Đây là một đoạn ghi âm của một người đàn ông nói tiếng Việt với giọng điệu vui vẻ và hài hước.,"Âm thanh trong đoạn ghi âm này là **tiếng nói của một người đàn ông (có thể là nam giới trẻ hoặc trung niên)**, nói bằng tiếng Việt với giọng điệu **thân mật, gần gũi, có phần hào hứng và vội vã**. Nội dung là một cuộc trò chuyện ngắn, mang tính chất **giao tiếp đời thường, có thể là giữa bạn bè hoặc người thân**, trong đó người nói:
+
+- **Nhận ra rằng nơi hiện tại không phù hợp** (“xem ra là nơi này không phù hợp với chúng ta rồi”),
+- **Đề nghị đi ăn**, vì **đã đói** (“anh đói lắm rồi”),
+- **Kêu gọi hành động nhanh chóng** (“đi thôi”, “chào nhé”, “bye”),
+- **Kết thúc cuộc trò chuyện một cách vui vẻ, tự nhiên**.
+
+**Âm thanh cụ thể:**
+- **Giọng nói**: Nam, rõ ràng, có thể nghe thấy hơi thở nhẹ, cho thấy sự hào hứng hoặc vội vàng.
+- **Tốc độ**: Trung bình đến nhanh, phù hợp với sự thúc giục.
+- **Ngữ điệu**: Dễ thương, thân thiện, có chút “bắt đầu hành động”.
+- **Không có âm thanh nền rõ rệt** — không có nhạc, không có tiếng ồn, không có tiếng động vật hay môi trường xung quanh — chỉ có giọng nói.
+
+**Tình huống có thể xảy ra:**
+- Hai người đang ở một nơi nào đó (có thể là quán cà phê, công viên, khu vui chơi...) nhưng cảm thấy không hợp, nên quyết định đi ăn.
+- Có thể là một buổi hẹn hò, hoặc bạn bè đi chơi, và họ đang “chốt” kế hoạch ăn uống.
+
+**Tóm lại:**
+> Đây là một đoạn **âm thanh lời nói tự nhiên, thân mật, có tính hành động**, ghi lại một khoảnh khắc đời thường khi hai người quyết định rời khỏi một nơi không phù hợp để đi ăn vì đói — mang đậm chất giao tiếp xã hội, gần gũi và vui vẻ.
+
+Nếu bạn cần phân tích thêm về ngữ điệu, cảm xúc, hoặc ngữ cảnh cụ thể hơn — mình có thể giúp!",Đây là một đoạn ghi âm của một người đàn ông nói tiếng Việt với giọng điệu vui vẻ và hài hước.,"Âm thanh này là một đoạn hội thoại ngắn bằng tiếng Việt giữa hai người, có vẻ như đang trong bối cảnh vui vẻ hoặc hài hước. Dưới đây là mô tả chi tiết:
+
+- **Nội dung:**  
+  Một người nam (có thể gọi là ""anh"") nói với một người nữ (""em yêu à"") rằng nơi này không phù hợp với họ và họ cần đi ăn vì anh ấy rất đói. Sau đó, cả hai tạm biệt nhau một cách thân mật với lời chào ""Chào nhé"", ""Bye bye"".
+
+- **Giọng nói:**  
+  Giọng nam có chút mệt mỏi hoặc đùa cợt, còn giọng nữ chỉ xuất hiện một tiếng ""Ừ"" ngắn gọn, có thể biểu thị sự đồng ý hoặc đáp lại nhẹ nhàng.
+
+- **Không khí:**  
+  Không khí khá thoải mái, gần gũi, có chút hài hước hoặc châm biếm nhẹ do hoàn cảnh ""không phù hợp"" nhưng vẫn quyết định rời đi để đi ăn.
+
+- **Âm thanh nền:**  
+  Không rõ ràng về âm nhạc hay tiếng ồn nền, nhưng có thể nghe thấy vài âm thanh nhỏ như tiếng động nhẹ hoặc tiếng cười khẽ, góp phần tạo nên cảm giác tự nhiên của cuộc trò chuyện đời thường.
+
+Tóm lại, đây là một đoạn hội thoại ngắn, vui tươi và mang tính chất đời thường, thể hiện mối quan hệ thân thiết giữa hai người.","Âm thanh này bao gồm một giọng nam đang nói chuyện bằng tiếng Việt, xen kẽ là một vài tiếng đáp lại rất ngắn từ một giọng nữ. Xuyên suốt đoạn âm thanh là tiếng nhạc nền nhẹ nhàng, du dương."
+12410366,53,UCrbJ-zKXRasBqf1VQTDYiqg_cyBZOCocvAc-00380_pseu-haohung_sub03099766-03256518_t03107225-03117755_00002,audio/260710_emo_1/Bac/cyBZOCocvAc_03099766_03256518/cyBZOCocvAc_03099766_03256518_03099766_03256518/UCrbJ-zKXRasBqf1VQTDYiqg_cyBZOCocvAc-00380_pseu-haohung_sub03099766-03256518_t03107225-03117755_00002.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""hào hứng"", ""cảm xúc phụ"": ""khó chịu"", ""note"": """"}",2,0,11890.0,2026-07-13 23:41:02,,,,,10.53,11787,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Hào hứng"",
+  ""cảm xúc phụ"": ""Khó chịu"",
+  ""note"": """"
+}",2026-07-13 22:43:02,2026-07-13 23:41:02,,0.0,,0,,,,,"Đây là âm thanh của một đoạn hội thoại bằng tiếng Việt, có vẻ như được trích từ một bộ phim hoặc vở kịch.
+
+**Mô tả chi tiết:**
+
+*   **Người nói:** Một người phụ nữ với giọng nói trẻ trung.
+*   **Giọng điệu và cảm xúc:** Giọng nói thể hiện sự chân thành, có phần khẩn khoản và tin tưởng. Người nói dường như đang cố gắng thuyết phục hoặc tâm sự với người mà cô ấy gọi là ""má"" (mẹ).
+*   **Nội dung:** Cô gái đang kể lại rằng ban đầu mình cũng thấy khó tin nên đã phải bỏ công đi ""rình mò"" để xem xét sự việc. Sau đó, cô khẳng định chắc chắn với mẹ rằng một người tên là ""chú Ba"" đối xử rất tốt và dễ dãi với mẹ con họ.
+*   **Bối cảnh âm thanh:** Có thể nghe thấy tiếng chim hót líu lo ở nền, cho thấy cuộc trò chuyện có thể diễn ra trong một không gian mở, gần gũi với thiên nhiên như sân vườn hoặc nông thôn.",,"Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt, có thể là trong một cuộc trò chuyện hoặc phát biểu.","Âm thanh trong đoạn văn bạn cung cấp là **giọng nói của một người trẻ (có thể là con gái hoặc con trai trẻ)**, nói bằng **tiếng Việt Nam**, với **giọng điệu nhẹ nhàng, gần gũi, có chút ngây thơ và chân thành**, như đang kể chuyện hoặc chia sẻ với người lớn tuổi (có thể là mẹ hoặc người thân).
+
+### Mô tả chi tiết âm thanh:
+
+- **Giọng nói**: Nữ, trẻ, có thể trong độ tuổi thiếu niên hoặc đầu thanh niên. Giọng ấm áp, có chút “nũng nịu” hoặc “thân mật” khi nói chuyện với người lớn.
+- **Ngữ điệu**: Dễ thương, chậm rãi, có chút ngập ngừng, như đang suy nghĩ hoặc cố gắng giải thích cho người nghe hiểu. Có thể nghe thấy một chút **ngữ điệu miền Bắc hoặc miền Trung** (do cách phát âm “con nghe”, “má”, “đó”, “nè”, “lắm”… rất tự nhiên, gần gũi).
+- **Tone giọng**: Dễ thương, có chút **thuyết phục**, **chân thành**, và **thiếu sự cứng nhắc** — như đang cố gắng làm rõ một điều mà người nghe chưa tin.
+- **Âm thanh môi trường**: Không có âm thanh nền (như tiếng động vật, tiếng xe cộ, nhạc nền…), chỉ có **giọng nói thuần túy** — có thể là bản ghi âm hoặc lời thoại trong phim, kịch, hoặc cuộc trò chuyện ghi lại.
+- **Cách nói**: Có sử dụng **từ ngữ địa phương, lóng, thân mật** như:
+  - “**con nghe**” → thay vì “tôi nghe”
+  - “**má**” → thay vì “mẹ”
+  - “**đó**”, “**nè**”, “**lắm**” → các từ nhấn mạnh cảm xúc, tạo sự gần gũi
+  - “**chưa nè**”, “**chưa nè**” → có thể là cách nói nhấn mạnh sự thật hoặc sự ngạc nhiên
+
+### Ý nghĩa nội dung (để hiểu âm thanh tốt hơn):
+
+Người nói đang kể lại một sự việc mà ban đầu cô ấy cũng **khó tin**, nên đã **tự mình đi vào rừng tìm hiểu** — và sau khi thấy tận mắt, cô ấy **chắc chắn rằng điều đó là thật**. Cô ấy cũng **khen ngợi người được nhắc đến (chú bà)** vì **đối xử rất tốt với cô** — điều này khiến cô cảm động và tin tưởng.
+
+---
+
+### Tóm lại:
+
+> **Âm thanh là giọng nói của một cô gái trẻ, nói chuyện thân mật, chân thành, có chút ngây thơ và đáng yêu, với ngữ điệu nhẹ nhàng, chậm rãi, gần gũi như đang chia sẻ một câu chuyện thật sự với người lớn tuổi — có thể là mẹ hoặc người thân. Không có âm thanh nền, chỉ có giọng nói thuần túy, mang đậm chất giao tiếp đời thường, gần gũi và giàu cảm xúc.**
+
+Nếu bạn đang mô tả âm thanh để dùng cho **dự án âm thanh, phim, game, hoặc AI voice**, thì đây là một mẫu giọng **“thân thiện, dễ thương, chân thành, có cảm xúc”** — rất phù hợp với nhân vật trẻ, ngây thơ, có trái tim ấm áp.
+
+Bạn có muốn mình mô tả thêm về **tốc độ nói, ngữ điệu, hoặc gợi ý giọng nói phù hợp cho AI** không?","Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt, có thể là trong một cuộc trò chuyện hoặc phát biểu.","Âm thanh này là một đoạn hội thoại bằng tiếng Việt giữa hai mẹ con.
+
+**Tóm tắt nội dung:**
+Một cô gái đang kể lại với mẹ mình về một trải nghiệm đáng kinh ngạc. Ban đầu, cô ấy cũng khó tin những gì mình nghe được, vì vậy cô đã phải ""rình mò"" để xác minh sự thật. Cô khẳng định với mẹ rằng một người phụ nữ tên ""Chú bà"" đối xử rất dễ dãi và tốt với chính đứa con của mình.
+
+**Đặc điểm âm thanh:**
+*   **Người nói:** Một giọng nữ trẻ (dường như là con gái) với giọng điệu chân thành, có phần hào hứng và chắc chắn.
+*   **Bối cảnh:** Âm thanh nền có tiếng chim hót ríu rít, gợi ý rằng cuộc trò chuyện diễn ra ở một không gian yên tĩnh, ngoài trời hoặc gần cửa sổ mở.
+*   **Chất lượng:** Chất lượng âm thanh khá rõ ràng, phù hợp cho việc nghe hiểu nội dung lời thoại.","Âm thanh chính trong đoạn ghi âm là **tiếng nói của một người phụ nữ** bằng tiếng Việt. Ngoài ra, còn có **tiếng động vật** nghe như tiếng côn trùng hoặc tiếng kêu của một loài động vật nhỏ khác."
+12330645,53,UCieqV5IA9WTBcKtEILmE2jg_tiTyIH1PDGU-00012_pseu-trungtinh_sub00009869-00126830_t00089941-00095290_00011,audio/260630_emo_2/Bac/tiTyIH1PDGU_00009869_00126830/tiTyIH1PDGU_00009869_00126830_00009869_00126830/UCieqV5IA9WTBcKtEILmE2jg_tiTyIH1PDGU-00012_pseu-trungtinh_sub00009869-00126830_t00089941-00095290_00011.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""hạnh phúc"", ""cảm xúc phụ"": ""trung tính"", ""note"": """"}",2,0,11897.0,2026-07-01 12:10:41,,,,,5.35,11807,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Hạnh phúc"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",2026-07-01 11:48:05,2026-07-01 12:10:41,,0.0,,0,,,,,"Đây là một đoạn hội thoại ngắn bằng tiếng Việt của một người phụ nữ.
+
+**Nội dung:** Người nói đang cảm ơn một người phụ nữ khác (được gọi là ""cô"") vì đã cưu mang mẹ chồng tương lai của mình. Sau đó, cô ấy mời mọi người vào trong nhà.
+
+**Âm thanh và giọng điệu:**
+*   **Giọng nói:** Giọng của một phụ nữ trẻ, rõ ràng và lịch sự.
+*   **Ngữ điệu:** Thể hiện sự chân thành, biết ơn và niềm nở khi mời khách.
+*   **Bối cảnh:** Âm thanh khá sạch, không có nhiều tiếng ồn nền, gợi ý đây có thể là một đoạn trích từ phim truyền hình hoặc một vở kịch.",,Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu nhẹ nhàng và thân thiện.,"Âm thanh trong đoạn này là **tiếng nói của một người phụ nữ**, có giọng **ấm áp, thân thiện và mang tính xã giao**, đang nói trong một không gian **trong nhà hoặc gần nhà**, có thể là trong một buổi gặp gỡ, lễ đón dâu, hoặc buổi gặp mặt gia đình.
+
+Cụ thể:
+
+- **Giọng nói**: Nữ, có thể ở độ tuổi trung niên hoặc trẻ trung, giọng nhẹ nhàng, rõ ràng, mang sắc thái **cảm ơn và mời gọi**.
+- **Ngữ điệu**: Thân thiện, lịch sự, có phần **hào hứng hoặc vui mừng**, thể hiện sự trân trọng và chào đón.
+- **Nội dung**: Cô ấy đang **cảm ơn một người nào đó** vì đã “mang mẹ chồng tương lai của tôi” — điều này ngụ ý một sự kiện quan trọng như **lễ đón dâu, lễ cưới, hoặc buổi gặp mặt gia đình**. Sau đó, cô mời mọi người vào trong nhà, thể hiện sự **chào đón và tiếp đón nồng nhiệt**.
+- **Âm thanh nền**: Không có tiếng ồn, nhạc nền hay hiệu ứng đặc biệt — chỉ là **giọng nói thuần túy**, có thể được ghi âm trong điều kiện **trong nhà, yên tĩnh**, hoặc trong một không gian được chuẩn bị kỹ lưỡng cho sự kiện.
+
+👉 **Tóm lại**: Đây là một đoạn **giọng nói tự nhiên, thân thiện, mang tính xã giao và lễ hội**, được ghi lại trong một **không gian ấm cúng, có thể là trong nhà**, với nội dung **cảm ơn và mời chào**, phù hợp với các dịp **lễ cưới, gặp mặt gia đình, hoặc sự kiện quan trọng trong đời sống gia đình**.
+
+Nếu bạn cần mô tả thêm về **giọng nói (giọng trầm/nhẹ, tốc độ, ngữ điệu)** hoặc **ngữ cảnh (lễ cưới, tiệc tân gia...)**, mình có thể phân tích sâu hơn!",Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu nhẹ nhàng và thân thiện.,"Đoạn âm thanh này là một câu thoại ngắn trong phim hoặc chương trình truyền hình, được thể hiện bởi giọng nữ với ngữ điệu lịch sự và nhẹ nhàng.
+
+**Nội dung:**
+""Cảm ơn cô đã cưu mang mẹ chồng tương lai của tôi. Tôi... mọi người vào trong nhà đi ạ.""
+
+**Phân tích âm thanh:**
+
+*   **Giọng nói:** Là giọng của một phụ nữ trẻ, nói tiếng Việt với giọng Nam Bộ (miền Tây). Giọng nói rõ ràng, phát âm chuẩn, có chút nhấn nhá tạo cảm giác chân thành và biết ơn.
+*   **Không khí:** Không gian yên tĩnh, không có tiếng ồn nền hay nhạc nền, làm nổi bật lời nói của nhân vật.
+*   **Tâm trạng:** Người nói thể hiện sự biết ơn và niềm vui. Cách xưng hô ""cô"" và ""mẹ chồng tương lai"" cho thấy đây là một tình huống gia đình ấm áp, có thể là cảnh đón dâu hoặc gặp gỡ giữa hai bên gia đình trước ngày cưới.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 49.727186049s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49s'}]}}"
+12434734,53,UCrbJ-zKXRasBqf1VQTDYiqg_6HcXh1Ra0hg-00440_pseu-lolang_sub03531884-03720952_t03685565-03698778_00022,audio/260703_emo_1/Nam/6HcXh1Ra0hg_03531884_03720952/6HcXh1Ra0hg_03531884_03720952_03531884_03720952/UCrbJ-zKXRasBqf1VQTDYiqg_6HcXh1Ra0hg-00440_pseu-lolang_sub03531884-03720952_t03685565-03698778_00022.wav,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Hạnh phúc"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",1,0,,2026-07-17 21:29:23,,,,,13.21,11958,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Hạnh phúc"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",2026-07-17 21:29:23,,,0.0,,0,,,,,"Đây là một đoạn hội thoại của một người phụ nữ với giọng nói mang đậm chất Nam Bộ.
+
+*   **Nội dung:** Người phụ nữ đang kể về một thói quen hoặc lời cầu nguyện diễn ra vào mỗi tối. Cô ấy thắp nhang và khấn ông ngoại, xin ông phù hộ cho mọi người ở đó có được việc làm ổn định. Mục đích của lời cầu nguyện này là để không ai phải bỏ nhà ra đi vì khó khăn.
+*   **Giọng điệu:** Giọng nói rất chân thành, tha thiết và có phần lo lắng, thể hiện sự quan tâm sâu sắc đến cuộc sống và tương lai của những người xung quanh.
+*   **Âm thanh nền:** Có một bản nhạc nền du dương, nhẹ nhàng, tạo nên một không khí trầm mặc và xúc động, phù hợp với nội dung của lời cầu nguyện.",,"Âm thanh là một bài hát được thể hiện bằng giọng hát của một người phụ nữ, có giai điệu nhẹ nhàng và lời ca mang tính chất trữ tình.","Âm thanh trong đoạn này là **giọng nói của một người phụ nữ**, có vẻ như đang nói chuyện trong không gian gia đình, có thể là trong nhà hoặc một nơi yên tĩnh, ấm cúng. Giọng cô ấy **thân mật, nhẹ nhàng, mang sắc thái cầu nguyện hoặc tâm tình**, như đang chia sẻ một điều gì đó rất quan trọng và đầy cảm xúc.
+
+Cô ấy nói bằng **tiếng Việt Nam**, với ngữ điệu **thân thiết, gần gũi**, có thể là người lớn tuổi hoặc người đang kể chuyện với sự trân trọng. Nội dung là về việc **mỗi tối thắp nhang, khấn ông ngoại để xin phù hộ cho mọi người trong gia đình có việc làm ổn định**, và nhấn mạnh rằng **“không có ai bỏ mẹ con mình đi hết”** — điều này cho thấy sự gắn bó, lo lắng và mong muốn giữ gìn gia đình.
+
+**Không có âm thanh nền rõ rệt** như tiếng động vật, nhạc, hay tiếng ồn, chỉ có **giọng nói chính** — điều này làm cho người nghe tập trung vào lời nói và cảm xúc của người nói.
+
+**Tóm lại, âm thanh này là một đoạn nói chuyện chân thành, đầy cảm xúc, mang tính tâm linh và gia đình, được ghi lại trong môi trường yên tĩnh, không có nhiễu âm.**
+
+Nếu bạn đang mô tả để dùng cho mục đích sản xuất âm thanh, phim ảnh, hoặc podcast — đây là một đoạn **“voiceover” hoặc “dialogue” rất phù hợp với các cảnh gia đình, tâm linh, hoặc phim truyền hình về đời sống nông thôn, tâm tình, hoặc truyền thống thờ cúng.**
+
+---
+
+✅ **Mô tả ngắn gọn:**
+> Một giọng nữ nhẹ nhàng, chân thành, kể chuyện về việc thắp nhang cầu nguyện ông ngoại phù hộ gia đình, không ai bỏ mẹ con đi, trong không gian yên tĩnh, không có âm thanh nền.","Âm thanh là một bài hát được thể hiện bằng giọng hát của một người phụ nữ, có giai điệu nhẹ nhàng và lời ca mang tính chất trữ tình.","Âm thanh này là một đoạn hội thoại ngắn trong đó một người phụ nữ đang nói chuyện với giọng điệu nhẹ nhàng, trìu mến và đầy hy vọng.
+
+**Nội dung:**
+Người phụ nữ đưa ra một đề nghị: ""Thôi vậy đi, mỗi tối sẽ thắp nhang khấn ông ngoại, xin ông ngoại phù hộ cho mọi người ở đây có được việc làm ổn định."" Cô ấy kết luận rằng như vậy thì sẽ không ai bỏ mẹ con mình đi hết.
+
+**Đặc điểm âm thanh:**
+*   **Giọng nói:** Giọng nữ, rõ ràng, ấm áp và chân thành.
+*   **Nhạc nền:** Có một bản nhạc nền bằng đàn dây (có thể là đàn tranh hoặc đàn nhị) rất nhẹ nhàng, tạo không khí trang nghiêm, hoài niệm và mang hơi hướng dân gian truyền thống.
+*   **Không khí tổng thể:** Âm thanh tạo nên một cảm giác bình yên, ấm cúng nhưng cũng rất xúc động, như một lời cầu nguyện tha thiết cho tương lai của gia đình.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 49.539788604s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49s'}]}}"
+12352686,53,UCSgvy5kVFpbsP72Z9T4eGxw_zTDW9z6RgA0-00045_pseu-daukho_sub00364649-00389118_t00376377-00386097_00003,audio/260703_emo_1/Bac/zTDW9z6RgA0_00364649_00389118/zTDW9z6RgA0_00364649_00389118_00364649_00389118/UCSgvy5kVFpbsP72Z9T4eGxw_zTDW9z6RgA0-00045_pseu-daukho_sub00364649-00389118_t00376377-00386097_00003.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""khó chịu"", ""cảm xúc phụ"": ""trung tính"", ""note"": """"}",2,0,11867.0,2026-07-04 22:43:55,,,,,9.72,11717,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Khó chịu"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",2026-07-03 20:13:35,2026-07-04 22:43:55,,0.0,,0,,,,,"Đây là âm thanh ghi lại lời than phiền, bức xúc của một người phụ nữ.
+
+Giọng nói của cô ấy thể hiện rõ sự bất bình và cảm giác bị oan ức. Cô ấy đang so sánh hoàn cảnh của mình với một người khác, người được mô tả là ""cục cưng của chủ tịch"" nên sẽ không bao giờ bị đuổi việc. Trong khi đó, bản thân cô tự nhận mình là ""người bị hại"", vừa bị trừ lương lại vừa bị kỷ luật.
+
+Tóm lại, đây là một đoạn hội thoại đầy cảm xúc tiêu cực như giận dữ, bất công và thất vọng về một tình huống ở nơi làm việc.",,Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu và ngữ cảnh thể hiện sự tức giận hoặc phẫn nộ.,"Âm thanh trong đoạn này là **giọng nói của một người phụ nữ**, có vẻ đang **phàn nàn, bức xúc và hơi than thở**. Cô ấy nói với **giọng điệu đầy cảm xúc**, có thể là đang kể lại một sự việc không công bằng hoặc đang tự vệ trước một tình huống bất lợi.
+
+**Đặc điểm âm thanh:**
+
+- **Giọng nữ**, có thể ở độ tuổi trung niên hoặc trẻ trung, giọng **nóng nảy, có chút nghẹn ngào hoặc phẫn nộ**.
+- **Ngữ điệu nhấn mạnh**, đặc biệt ở các từ như “**cục cưng**”, “**chủ tịch**”, “**đuổi việc**”, “**bị hại**”, “**bị trừ lương**”, “**bị kỷ luật**” — cho thấy sự **bất bình và cảm thấy mình bị đối xử bất công**.
+- **Tốc độ nói trung bình**, có chút **ngắt quãng, lặp lại** (như “**còn em đây này**”, “**vừa bị trừ lương, lại còn vừa bị kỷ luật nữa**”) — cho thấy sự **bức xúc tích tụ**.
+- **Không có âm thanh nền rõ rệt**, không có nhạc, không có tiếng ồn — chỉ là **giọng nói thuần túy**, có thể là ghi âm hoặc nói trực tiếp trong môi trường yên tĩnh.
+
+**Tâm lý và ngữ cảnh:**
+
+Người nói đang **so sánh hoàn cảnh của mình với người khác** — người kia là “cục cưng của chủ tịch”, nên “không thể bị đuổi việc”, trong khi **mình là người bị hại, bị trừ lương, bị kỷ luật** — cho thấy **cảm giác bất công, bất lực, và có thể là đang tìm sự đồng cảm hoặc ủng hộ từ người nghe**.
+
+👉 **Tóm lại:** Đây là một đoạn **giọng nói đầy cảm xúc, phàn nàn, bức xúc của một người phụ nữ đang kể về sự bất công mà mình phải chịu, trong khi người khác lại được ưu ái. Âm thanh mang tính chất “tâm sự” hoặc “đòi công lý” trong môi trường làm việc.**
+
+Nếu bạn cần phân tích thêm về ngữ điệu, ngữ cảnh xã hội, hoặc muốn chuyển thành văn bản viết lại — mình có thể giúp!",Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu và ngữ cảnh thể hiện sự tức giận hoặc phẫn nộ.,"Âm thanh này là một đoạn hội thoại bằng tiếng Việt của một người phụ nữ đang than thở, phàn nàn về tình huống công việc không công bằng.
+
+Dưới đây là mô tả chi tiết:
+
+*   **Nội dung:** Người nói cho rằng một người nào đó (được gọi là ""cục cưng"") là con cưng của chủ tịch nên sẽ không bao giờ bị đuổi việc. Ngược lại, chính cô ấy mới là người bị hại, vừa bị trừ lương vừa bị kỷ luật.
+*   **Giọng nói và Cảm xúc:** Giọng nói của người phụ nữ mang nhiều uất ức, bất bình và có phần cay đắng. Cô ấy nhấn mạnh sự chênh lệch trong cách đối xử giữa hai bên.
+*   **Bối cảnh:** Có vẻ như đây là một cuộc trò chuyện riêng tư, nơi cô ấy đang bày tỏ nỗi khổ tâm của mình với một người khác.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 49.324938499s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49s'}]}}"
+12386700,53,UCzwTc2-e1U61XGCxB14_rUA_Epk-3T-6wHU-00539_pseu-lolang_sub03570950-03729608_t03693800-03708818_00023,audio/260630_emo_2/Nam/Epk-3T-6wHU_03570950_03729608/Epk-3T-6wHU_03570950_03729608_03570950_03729608/UCzwTc2-e1U61XGCxB14_rUA_Epk-3T-6wHU-00539_pseu-lolang_sub03570950-03729608_t03693800-03708818_00023.wav,"{ ""giới tính"": ""nam"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""khó chịu"", ""cảm xúc phụ"": ""khó chịu"", ""note"": """"}",2,0,12087.0,2026-07-07 09:06:56,,,,,15.02,11976,"{
+  ""giới tính"": ""nam"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Khó chịu"",
+  ""cảm xúc phụ"": ""Khó chịu"",
+  ""note"": """"
+}",2026-07-06 09:37:47,2026-07-07 09:06:56,,0.0,,0,,,,,"Đoạn âm thanh này là một mẩu hội thoại hài hước giữa hai người đàn ông, có vẻ như đang đóng kịch hoặc kể chuyện.
+
+*   **Người thứ nhất:** Nói với giọng kể chuyện rất nhanh, hào hứng và có phần than vãn. Anh ta đang mô tả lại cảnh mình bị một người tên ""Ba"" bắt phải chạy qua chạy lại để làm bia tập bắn. Anh ta nhấn mạnh việc người bắn (""Ba"") rất giỏi, ""đánh không trượt phát nào"".
+*   **Người thứ hai:** Chỉ lên tiếng ở cuối đoạn với những âm thanh ngắn gọn thể hiện sự đau đớn (như ""Ái da"", ""Ui da""), nhằm minh họa cho việc bị đánh trúng như lời người kia vừa kể.
+
+Tóm lại, đây là một tình huống hài được tạo ra từ lời kể sống động của một người và phản ứng bằng âm thanh của người còn lại.",,"Đây là một đoạn ghi âm của một cuộc trò chuyện giữa hai người nói tiếng Việt, trong đó có tiếng chim hót và tiếng động vật khác.","Âm thanh trong đoạn ghi âm này là **tiếng nói của một người đàn ông đang kể lại một tình huống hành động hoặc trò chơi (có thể là game hoặc một cuộc rượt đuổi thực tế)** với giọng nói **rất cảm xúc, hào hứng, và có phần bực bội hoặc “chơi quá đà”**.
+
+### Chi tiết âm thanh:
+
+- **Giọng nói**: Nam giới, nói nhanh, có dấu hiệu **hét lên hoặc nói lớn** ở một số điểm, thể hiện sự **căng thẳng, phấn khích, hoặc bực bội**.
+- **Ngữ điệu**: Rất **biểu cảm, có tính kể chuyện**, xen kẽ giữa **giọng nói bình thường và giọng hét** (ví dụ: “trời ơi”, “muốn chết luôn”, “không trượt phát nào luôn”).
+- **Ngữ cảnh**: Người nói đang **kể lại một tình huống “đánh nhau” hoặc “rượt đuổi”** trong một trò chơi hoặc tình huống thực tế, với nhân vật “anh” và “anh D” (có thể là nhân vật trong game hoặc người chơi khác). Có sự **chuyển động liên tục** (“chạy qua chạy lại”, “bỏ nhỏ”, “vô đây”, “vô lại”).
+- **Cảm xúc**: **Hài hước, bực bội, phấn khích, có chút “chơi quá”**, như thể đang kể lại một tình huống “điên rồ” hoặc “không thể tin được”.
+- **Âm thanh nền**: Không có nhạc nền hay hiệu ứng âm thanh đặc biệt. Chỉ có **tiếng nói và hơi thở, tiếng hít vào thở ra** (có thể nghe thấy ở cuối đoạn, như “úi giời”, “ui da” — thể hiện sự mệt mỏi hoặc bất ngờ).
+- **Chất lượng âm thanh**: Có vẻ là **ghi âm bằng điện thoại hoặc thiết bị không chuyên nghiệp**, có chút **nhiễu âm, tiếng vang nhẹ**, và **giọng nói bị “nổ” ở một số điểm do nói quá lớn**.
+
+---
+
+### Tóm tắt:
+
+> Đây là **một đoạn ghi âm kể chuyện bằng giọng nói nam giới**, với **ngữ điệu hào hứng, bực bội, hài hước**, mô tả một tình huống **rượt đuổi hoặc đánh nhau trong game hoặc thực tế**, có sự **chuyển động liên tục, nhân vật “chạy qua chạy lại”**, và kết thúc bằng **tiếng thở hổn hển hoặc kêu “ui da”** — cho thấy sự **mệt mỏi hoặc bất ngờ**. Không có nhạc hay hiệu ứng, chỉ có giọng nói và hơi thở, chất lượng âm thanh **tự nhiên, không chuyên nghiệp**.
+
+---
+
+### Gợi ý thêm:
+
+Nếu đây là từ một video game (ví dụ: PUBG, Free Fire, Liên Quân...), thì đây có thể là **một đoạn “highlight” hoặc “clip hài hước”** được chia sẻ trên mạng xã hội, với **lời bình luận đầy cảm xúc** của người chơi. Nếu là tình huống thực tế, thì có thể là **một cuộc rượt đuổi hoặc chơi đùa “dã man”** giữa bạn bè.
+
+---
+
+✅ **Tóm lại: Âm thanh là một đoạn kể chuyện bằng giọng nói nam, đầy cảm xúc, hào hứng, có lúc hét, có lúc thở hổn hển, mô tả một tình huống rượt đuổi hoặc đánh nhau “điên rồ”, chất lượng âm thanh tự nhiên, không chuyên nghiệp.**","Đây là một đoạn ghi âm của một cuộc trò chuyện giữa hai người nói tiếng Việt, trong đó có tiếng chim hót và tiếng động vật khác.","Đoạn âm thanh này ghi lại một cuộc trò chuyện giữa hai người đàn ông, trong đó một người đang kể lại một câu chuyện với giọng điệu hào hứng, nhanh và có phần căng thẳng.
+
+**Nội dung chính:**
+Người kể chuyện (giọng nam, cao) mô tả một tình huống bị truy đuổi hoặc đánh nhau với một người khác tên là ""anh"". Anh ta nhấn mạnh vào việc đối thủ rất to lớn (""cao to lực lưỡng"") và hung hăng (""đánh không trượt phát nào luôn""). Người nghe (giọng nam, trầm hơn) chỉ đưa ra những tiếng phản hồi ngắn như ""Thôi thôi"" để thể hiện sự kinh ngạc hoặc muốn chấm dứt câu chuyện.
+
+**Các loại âm thanh nổi bật:**
+*   **Giọng nói:** Là yếu tố chủ đạo, chiếm phần lớn thời lượng của đoạn âm thanh. Giọng kể chuyện biến đổi linh hoạt từ bình thường sang cường điệu, tạo cảm giác kịch tính.
+*   **Tiếng động vật:** Có thể nghe thấy tiếng chim kêu ríu rít ở nền, cho thấy bối cảnh có thể là ngoài trời hoặc gần cửa sổ.
+*   **Âm thanh diễn xuất:** Cuối cùng, người kể chuyện phát ra một vài tiếng rên rỉ nhẹ nhàng, có vẻ như đang cố gắng tái hiện lại cảm giác bị đánh đau đớn mà mình vừa mô tả.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 49.128155148s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49s'}]}}"
+12395427,53,UCUoI7xIedZVIGS2mBLB6ylw_V2pGPJSSlcs-00166_pseu-lolang_sub01228312-01294259_t01272322-01277384_00007,audio/260706_emo_1/Bac/V2pGPJSSlcs_01228312_01294259/V2pGPJSSlcs_01228312_01294259_01228312_01294259/UCUoI7xIedZVIGS2mBLB6ylw_V2pGPJSSlcs-00166_pseu-lolang_sub01228312-01294259_t01272322-01277384_00007.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""lo lắng"", ""cảm xúc phụ"": ""lo lắng"", ""note"": """"}",2,0,11872.0,2026-07-10 16:02:24,,,,,5.06,11733,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Lo lắng"",
+  ""cảm xúc phụ"": ""Lo lắng"",
+  ""note"": """"
+}",2026-07-09 15:19:13,2026-07-10 16:02:24,,0.0,,0,,,,,"Đây là âm thanh của một người phụ nữ đang nói chuyện bằng tiếng Việt.
+
+Giọng nói của cô ấy khá rõ ràng, với tốc độ vừa phải và ngữ điệu tự nhiên như trong một cuộc trò chuyện hàng ngày. Âm thanh được ghi lại trong một không gian yên tĩnh, không có tiếng ồn nền đáng kể nào khác.",,Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với tốc độ nhanh và giọng điệu nhẹ nhàng.,"Âm thanh trong đoạn này là **giọng nói của một người trẻ, có thể là nữ**, đang nói bằng tiếng Việt với giọng điệu **thẳng thắn, có phần do dự và lo lắng**. Cụ thể:
+
+- **Giọng nói**: Trung bình, không quá cao hay trầm, có thể là giọng nói tự nhiên trong cuộc trò chuyện đời thường.
+- **Ngữ điệu**: Có chút **băn khoăn, e dè**, thể hiện sự **lo lắng hoặc không yên tâm** về điều gì đó — cụ thể là “cậu ấy không được an toàn cho lắm”.
+- **Tốc độ**: Nói vừa phải, có chút ngập ngừng ở đầu câu (“nói tóm lại là...”), cho thấy người nói đang suy nghĩ hoặc cố gắng diễn đạt rõ ràng.
+- **Không có âm thanh nền**: Không có tiếng ồn, nhạc nền hay hiệu ứng âm thanh khác — chỉ là giọng nói thuần túy, có thể là ghi âm từ điện thoại hoặc micrô trong môi trường yên tĩnh.
+
+→ **Tóm lại**: Đây là một đoạn **giọng nói tự nhiên, mang cảm xúc lo lắng, e dè**, được ghi lại trong bối cảnh trò chuyện cá nhân, không có yếu tố âm thanh phụ trợ.
+
+Nếu bạn cần mô tả theo hướng **phân tích âm thanh học (acoustic analysis)**, thì:
+
+- **Tần số**: Dải trung bình (300 Hz – 3 kHz), phù hợp với giọng nói người lớn.
+- **Độ rõ ràng**: Cao, không bị nhiễu.
+- **Cấu trúc ngữ âm**: Ngữ điệu có dấu hiệu nhấn nhẹ ở từ “không được an toàn cho lắm”, cho thấy sự nhấn mạnh cảm xúc.
+
+→ Đây là một **âm thanh lời nói mang tính biểu cảm, truyền tải cảm xúc lo âu** — rất phù hợp với ngữ cảnh tâm lý hoặc tình cảm trong giao tiếp.",Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với tốc độ nhanh và giọng điệu nhẹ nhàng.,"Đoạn âm thanh này là một đoạn hội thoại ngắn bằng tiếng Việt, có đặc điểm nổi bật sau:
+
+*   **Nội dung:** Một người phụ nữ đang nói với giọng điệu lo lắng và nhẹ nhàng. Cô ấy tóm tắt lại suy nghĩ của mình rằng ""cậu ấy"" (một người nào đó) vẫn chưa thực sự an toàn.
+*   **Giọng nói:** Giọng nữ, ở độ tuổi trẻ hoặc trung niên, mang sắc thái tâm tư, trăn trở.
+*   **Âm thanh nền:** Có một âm thanh tần số thấp (tiếng ù ù) liên tục chạy xuyên suốt đoạn ghi âm, tạo cảm giác như đang ở trong một không gian kín hoặc có máy móc hoạt động.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 48.986800471s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}"
+12431993,53,UCQ6deCckW6dU4rSku7_cjrg_KtcvqdhDEnE-00021_pseu-unknown_sub00073032-00157998_t00145443-00153745_00014,audio/260703_emo_1/Nam/KtcvqdhDEnE_00073032_00157998/KtcvqdhDEnE_00073032_00157998_00073032_00157998/UCQ6deCckW6dU4rSku7_cjrg_KtcvqdhDEnE-00021_pseu-unknown_sub00073032-00157998_t00145443-00153745_00014.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""lo lắng"", ""cảm xúc phụ"": ""lo lắng"", ""note"": """"}",2,0,12105.0,2026-07-20 06:50:13,,,,,8.3,12031,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Lo lắng"",
+  ""cảm xúc phụ"": ""Lo lắng"",
+  ""note"": """"
+}",2026-07-20 06:25:29,2026-07-20 06:50:13,,0.0,,0,,,,,"Đây là một đoạn âm thanh hài hước, có vẻ như được trích từ một video giải trí hoặc phim sitcom.
+
+Mô tả chi tiết:
+*   **Giọng nói:** Một giọng nam đang than thở và phàn nàn với giọng điệu bực bội nhưng cũng rất buồn cười. Anh ta nói về việc ai đó (""nó"") cứ hay làm những chuyện kỳ lạ khiến anh ta nổi da gà và tự hỏi người kia đang âm mưu điều gì.
+*   **Hiệu ứng âm thanh:** Nổi bật nhất là hiệu ứng âm thanh ""boing"" hoặc tiếng lò xo nảy, được sử dụng đúng lúc để nhấn mạnh sự hài hước và tính chất ""kỳ quặc"" của tình huống.
+*   **Âm thanh nền:** Có thể nghe thấy tiếng cười khúc khích của một người khác ở phía sau, tạo cảm giác như đây là một cảnh quay có nhiều người.
+
+Tổng thể, đoạn âm thanh này mang tính chất giải trí cao, sử dụng lời thoại và hiệu ứng âm thanh để tạo ra một tình huống gây cười.",,"Đây là một đoạn ghi âm có chứa tiếng cười, tiếng nói và nhạc nền.","Âm thanh trong đoạn này là **tiếng nói của một người đang nói tiếng Việt**, với giọng **nói chuyện tự nhiên, gần gũi, mang tính cảm xúc cá nhân** — cụ thể là đang **thể hiện sự bực bội, khó chịu, và hơi “nổ” vì bị làm phiền hoặc bối rối bởi hành động kỳ lạ của ai đó**.
+
+Cụ thể:
+
+- **Nội dung lời nói**: Người nói đang thốt lên “Trời đất ơi”, “sao nó làm chuyện gì kỳ lạ vậy trời”, “mỗi lần nó làm chuyện kỳ lạ là tôi nổi da gà”, “nó âm mưu cái chuyện gì đây?”. Đây là lời **phản ứng cảm xúc mạnh mẽ**, thể hiện sự **bực bội, nghi ngờ, và lo lắng**.
+- **Giọng nói**: Giọng nữ, có thể là người trẻ hoặc trung niên, nói với **tốc độ nhanh, giọng điệu có phần “nổ”**, thể hiện sự **bực tức hoặc sốc**.
+- **Âm thanh nền**: Có thể nghe thấy **tiếng cười khúc khích hoặc tiếng lách cách nhẹ ở phía sau**, gợi ý rằng có **người khác đang ở gần, có thể đang cười hoặc phản ứng lại**, điều này làm tăng thêm cảm giác **“căng thẳng, bối rối, hoặc hài hước”** trong tình huống.
+- **Không có nhạc hay hiệu ứng đặc biệt** — đây là **âm thanh thu âm tự nhiên trong môi trường đời sống**, có thể là trong nhà, trong nhóm bạn, hoặc trong một tình huống giao tiếp thực tế.
+
+👉 **Tóm lại**: Đây là **âm thanh ghi lại một đoạn nói chuyện cá nhân, đầy cảm xúc, thể hiện sự bực bội và nghi ngờ trước hành động kỳ lạ của một người khác, kèm theo tiếng cười nền, gợi cảm giác vừa hài hước vừa căng thẳng.**
+
+Có thể là một đoạn **video hài, vlog, hoặc ghi âm đời sống thực tế** — rất phù hợp để dùng trong nội dung giải trí, chia sẻ cảm xúc, hoặc minh họa cho tình huống “người khác làm gì đó kỳ lạ khiến mình bực mình”.
+
+---
+
+Nếu bạn cần mô tả chi tiết hơn về **giọng nói, ngữ điệu, hoặc ngữ cảnh sử dụng**, hãy cho biết thêm nhé!","Đây là một đoạn ghi âm có chứa tiếng cười, tiếng nói và nhạc nền.","Âm thanh này là một đoạn hội thoại ngắn bằng tiếng Việt, có vẻ như trích từ một chương trình giải trí hoặc phim hài.
+
+**Mô tả chi tiết:**
+
+*   **Giọng nói:** Có một giọng nữ đang nói với giọng điệu ngạc nhiên và bực bội. Cô ấy than phiền về một ai đó (""nó"") luôn làm những ""chuyện kỳ lạ"", khiến cô phải nổi da gà. Cô ấy thắc mắc không biết lần này người đó lại ""âm mưu"" điều gì.
+*   **Hiệu ứng âm thanh (SFX):** Đi kèm với lời thoại là các hiệu ứng âm thanh hoạt hình mang tính hài hước, đặc biệt là tiếng ""boing"" (tiếng lò xo) và tiếng ""whoosh"" (tiếng gió) được sử dụng để nhấn mạnh sự kỳ quái và bất ngờ của câu chuyện.
+*   **Nhạc nền:** Có một bản nhạc nền nhẹ nhàng, vui nhộn, tạo nên không khí tổng thể cho đoạn clip mang tính chất giải trí.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 48.825779905s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}"
+12317811,53,UCieqV5IA9WTBcKtEILmE2jg_n9EU6ErZ_l0-00054_pseu-haohung_sub00417957-00489592_t00450357-00455690_00005,audio/260630_emo_1/Bac/n9EU6ErZ_l0_00417957_00489592/n9EU6ErZ_l0_00417957_00489592_00417957_00489592/UCieqV5IA9WTBcKtEILmE2jg_n9EU6ErZ_l0-00054_pseu-haohung_sub00417957-00489592_t00450357-00455690_00005.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""ngạc nhiên"", ""cảm xúc phụ"": ""trung tính"", ""note"": """"}",2,0,11877.0,2026-07-07 16:23:40,,,,,5.33,11748,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Ngạc nhiên"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",2026-06-30 17:31:54,2026-07-01 22:02:46,,0.0,,0,,,,,"Đây là âm thanh của một người phụ nữ đang nói với giọng điệu rất kịch tính, gấp gáp và có phần hoảng hốt.
+
+Cô ấy dường như vừa nhận ra hoặc xác nhận được điều gì đó quan trọng, thể hiện qua câu nói đầu tiên đầy khẳng định: ""Đúng rồi! Đúng bà ta rồi!"".
+
+Tiếp theo, giọng cô chuyển sang chất vấn một cách nhanh chóng và lo lắng khi hỏi về việc ""bà ta"" có đi cùng với ""con bé nhà quê"" hay không. Cách diễn đạt cho thấy đây có thể là một đoạn hội thoại trong một bộ phim truyền hình hoặc kịch, nơi nhân vật đang trong một tình huống căng thẳng hoặc bất ngờ.",,"Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu và cách phát âm đặc trưng của người miền Nam, có thể là người gốc Quảng Nam hoặc Đà Nẵng.","Âm thanh trong đoạn này là **giọng nói của một người phụ nữ**, có vẻ đang **nói chuyện với sự ngạc nhiên, hơi hào hứng và có phần đùa cợt**. Cô ấy nói bằng tiếng Việt, với ngữ điệu **nhanh, rõ ràng, và có chút nhấn mạnh** ở một số từ như “đúng rồi”, “bà ta rồi”, “có phải là bà ta”.
+
+Cụ thể:
+
+- **Giọng nói**: Nữ, có thể ở độ tuổi trung niên hoặc lớn tuổi hơn, giọng có chất “nói chuyện đời thường”, gần gũi, có thể đang ở trong một tình huống giao tiếp thân mật hoặc đùa giỡn.
+- **Ngữ điệu**: Có sự **thay đổi sắc thái cảm xúc** — bắt đầu bằng sự đồng tình (“đúng rồi”), sau đó chuyển sang nghi ngờ, tò mò, và cuối cùng là một câu hỏi mang tính **châm biếm hoặc trêu chọc** (“mà anh định trêu đùa đúng không?”).
+- **Tốc độ**: Nói nhanh, có nhịp điệu tự nhiên như đang “bắt chuyện” hoặc “phản ứng” với ai đó.
+- **Không có âm thanh nền**: Không nghe thấy tiếng động khác, không nhạc nền, không hiệu ứng âm thanh — chỉ là giọng nói thuần túy.
+
+→ **Tóm lại**: Đây là một đoạn **giọng nói nữ, nói tiếng Việt, trong bối cảnh trò chuyện thân mật hoặc đùa cợt, với cảm xúc vui vẻ, tò mò và có chút châm biếm**. Có thể là một cảnh trong phim, kịch, hoặc ghi âm cuộc trò chuyện đời thường.
+
+Nếu bạn cần mô tả thêm về **giọng nói (giọng trầm/nhẹ, giọng miền Bắc/ Nam, giọng trẻ/trung...)**, có thể cung cấp thêm ngữ cảnh hoặc đoạn văn bản dài hơn để phân tích chi tiết hơn.","Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu và cách phát âm đặc trưng của người miền Nam, có thể là người gốc Quảng Nam hoặc Đà Nẵng.","Đây là một đoạn âm thanh ngắn, trong đó có giọng nói của một phụ nữ đang ở trạng thái **bực tức, tức giận và buộc tội**.
+
+Cụ thể:
+*   **Giọng nói:** Giọng cao, lớn tiếng, thể hiện sự phẫn nộ và gay gắt.
+*   **Nội dung:** Người nói dường như đã nhận ra điều gì đó và đang chất vấn ai đó về việc ""bà ta"" đi cùng với một cô gái quê mà người đối diện từng định trêu đùa. Câu cuối cùng kết thúc bằng từ ""đúng không?"", thể hiện sự dồn ép và đòi hỏi một lời giải thích hoặc sự thừa nhận.
+*   **Bối cảnh:** Đoạn audio này rất có thể được trích từ một bộ phim truyền hình, phim điện ảnh hoặc vở kịch, trong đó có một cuộc xung đột hoặc tranh cãi kịch tính giữa các nhân vật.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 48.68958594s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}"
+12326738,53,UCLNefVG9XNkvRJCsfYTR2vg_NfWSG_uvlTQ-00638_pseu-khochiu_sub04814637-04987623_t04861094-04872046_00011,audio/260630_emo_1/Nam/NfWSG_uvlTQ_04814637_04987623/NfWSG_uvlTQ_04814637_04987623_04814637_04987623/UCLNefVG9XNkvRJCsfYTR2vg_NfWSG_uvlTQ-00638_pseu-khochiu_sub04814637-04987623_t04861094-04872046_00011.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""ngạc nhiên"", ""cảm xúc phụ"": ""buồn bã"", ""note"": """"}",2,0,12107.0,2026-07-08 14:44:06,,,,,10.95,12035,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Ngạc nhiên"",
+  ""cảm xúc phụ"": ""Buồn bã"",
+  ""note"": """"
+}",2026-07-01 08:28:51,2026-07-08 14:44:06,,0.0,,0,,,,,"Đây là một đoạn âm thanh ngắn, có vẻ như được trích từ một bộ phim truyền hình hoặc một vở kịch.
+
+**Mô tả chi tiết:**
+
+*   **Giọng nói:** Âm thanh chính là giọng nói của một người phụ nữ trẻ. Giọng cô ấy mang đầy cảm xúc, thể hiện sự bối rối, e thẹn và có phần phủ nhận. Cách nói chuyện rất tự nhiên, giống như đang trong một cuộc đối thoại.
+*   **Nội dung lời thoại:** Người phụ nữ đang phản ứng lại một điều gì đó liên quan đến tình yêu. Cô ấy nói: ""Cái gì mà yêu? Trời ơi! Đâu có phải yêu một người mà dễ dàng như vậy đâu."" Sau đó, cô ấy giải thích thêm: ""Chỉ là lúc em gặp Nghĩa với một người bạn nữa."" Lời thoại cho thấy cô ấy đang cố gắng thanh minh rằng mình không hề yêu ai đó.
+*   **Âm nhạc nền:** Xuyên suốt đoạn hội thoại là một bản nhạc nền nhẹ nhàng, du dương với giai điệu chậm rãi. Nhạc chủ yếu sử dụng đàn piano và dàn dây (strings), tạo nên một bầu không khí lãng mạn nhưng cũng đượm buồn, góp phần nhấn mạnh cảm xúc của nhân vật.
+*   **Hiệu ứng âm thanh:** Ở khoảng giữa đoạn clip (quanh giây thứ 6), có một hiệu ứng âm thanh đặc biệt nghe như tiếng chuông gió hoặc một âm thanh lấp lánh (""ting""), thường được dùng trong phim để nhấn mạnh một khoảnh khắc suy nghĩ hoặc chuyển cảnh cảm xúc.",,"Âm thanh là một đoạn giao hưởng với giai điệu nhẹ nhàng và êm dịu, có thể được sử dụng trong các buổi biểu diễn nghệ thuật hoặc làm nền cho các hoạt động thư giãn.","Âm thanh trong đoạn này là **giọng nói của một người phụ nữ trẻ**, nói bằng tiếng Việt, với giọng **thân mật, nhẹ nhàng, có chút trầm tư và hơi bối rối**. Cô ấy đang chia sẻ một cảm xúc cá nhân, có vẻ như đang **tự vấn hoặc tự giải thích** về mối quan hệ tình cảm — cụ thể là về việc “yêu” ai đó.
+
+Cách nói của cô ấy mang tính **tự sự, gần gũi như đang trò chuyện với một người bạn thân**. Có những khoảng lặng, ngắt nghỉ (như “ừm...”, “đâu có phải...”), cho thấy cô ấy đang **suy nghĩ, do dự hoặc muốn diễn đạt cẩn trọng**. Giọng nói có **ngữ điệu dao động nhẹ**, không cứng nhắc, tạo cảm giác chân thật, gần gũi.
+
+Không có nhạc nền hay âm thanh môi trường nào khác — đây là **âm thanh thuần túy giọng nói**, có thể là từ một **cuộc gọi điện thoại, ghi âm cá nhân, hoặc đoạn podcast/clip chia sẻ cảm xúc**.
+
+**Tóm lại:**
+> Đây là một đoạn **giọng nói nữ giới, nhẹ nhàng, trầm tư, mang tính tự sự**, đang chia sẻ về cảm xúc yêu đương một cách chân thành và có chút bối rối — không có nhạc hay hiệu ứng âm thanh, chỉ là giọng nói thuần túy, như đang tâm sự với bạn bè.
+
+Nếu bạn đang nghe, bạn sẽ cảm nhận được sự **thật thà, mềm mại và có chút “ngượng ngùng”** trong lời nói — rất gần gũi với cảm xúc đời thường.","Âm thanh là một đoạn giao hưởng với giai điệu nhẹ nhàng và êm dịu, có thể được sử dụng trong các buổi biểu diễn nghệ thuật hoặc làm nền cho các hoạt động thư giãn.","Đoạn âm thanh này là một đoạn hội thoại ngắn trong phim hoặc kịch, mang đậm chất tâm trạng và nhạc nền đặc trưng.
+
+**Tóm tắt nhanh:**
+Một cô gái đang than thở về chuyện tình cảm với một người bạn (có thể là nam giới). Cô ấy phủ nhận việc yêu đương dễ dàng và giải thích rằng cảm xúc của mình chỉ là sự ngượng nghịu khi ở bên cạnh người bạn đó.
+
+**Chi tiết âm thanh:**
+
+*   **Giọng nói:** Giọng nữ chính, trẻ trung, có chút bẽn lẽn và suy tư. Cách nói chuyện tự nhiên, như đang tâm sự thật lòng.
+*   **Nhạc nền:** Đây là yếu tố nổi bật nhất. Nhạc nền là bản piano buồn bã, nhẹ nhàng và giàu cảm xúc. Nó tạo nên một không khí trầm lắng, man mác, hoàn toàn phù hợp với tâm trạng của nhân vật đang thổ lộ những suy nghĩ nội tâm.
+*   **Hiệu ứng âm thanh:** Có một tiếng ""chime"" (tiếng chuông) nhỏ, trong trẻo vang lên ngay sau câu ""Trời ơi"", đóng vai trò như một điểm nhấn cho sự ngạc nhiên hay thốt lên của nhân vật.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 48.528536116s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}"
+12363840,53,UC-9QWQouVBTOBJERScuqsgA_Sh1ZRqOgKek-00353_pseu-lolang_sub03186183-03344032_t03186183-03191802_00000,audio/260630_emo_1/Bac/Sh1ZRqOgKek_03186183_03344032/Sh1ZRqOgKek_03186183_03344032_03186183_03344032/UC-9QWQouVBTOBJERScuqsgA_Sh1ZRqOgKek-00353_pseu-lolang_sub03186183-03344032_t03186183-03191802_00000.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""sợ hãi"", ""cảm xúc phụ"": ""lo lắng"", ""note"": """"}",2,0,11869.0,2026-07-06 00:27:09,,,,,5.62,11723,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Sợ hãi"",
+  ""cảm xúc phụ"": ""Lo lắng"",
+  ""note"": """"
+}",2026-07-05 16:17:38,2026-07-06 00:27:09,,0.0,,0,,,,,"Đây là âm thanh của một người phụ nữ đang trong trạng thái hoảng loạn, sợ hãi tột độ và tuyệt vọng.
+
+Cụ thể:
+*   **Giọng nói:** Giọng của người phụ nữ run rẩy, đứt quãng và nghẹn ngào như sắp khóc. Cô ấy liên tục gọi tên ""Mình ơi"" với giọng điệu khẩn thiết, van xin.
+*   **Nội dung:** Cô ấy lặp đi lặp lại cụm từ ""Mình ơi bình tĩnh lại đi"", cho thấy cô đang cố gắng trấn an một người thân (có thể là chồng hoặc bạn đời) đang trong cơn kích động, hoảng loạn hoặc gặp nguy hiểm.
+*   **Bối cảnh:** Âm thanh này gợi lên một tình huống căng thẳng và kịch tính, nơi một người đang cố gắng kiểm soát và giúp đỡ người kia thoát khỏi trạng thái mất kiểm soát.",,"Đây là một đoạn ghi âm tiếng Việt với nội dung ""mình ơi mình ơi mình ơi mình mình hơn mình tỉnh lại đi mình ơi mình hơn mình mình tỉnh mình ơi"".","Âm thanh trong đoạn ghi âm này là **tiếng nói của một người đang cố gắng bình tĩnh lại bản thân**, với giọng nói **vội vã, run rẩy, và có phần hoảng loạn hoặc xúc động mạnh**.
+
+Cụ thể:
+
+- **Nội dung**: Người nói lặp đi lặp lại cụm từ **“mình ơi”** (có thể là “mình ơi, bình tĩnh lại đi” hoặc “mình ơi, mình bình tĩnh” — tùy ngữ cảnh), kèm theo các từ như **“mình ơi, mình ơi, mình ơi”**, **“mình bình tĩnh lại đi”**, **“mình ơi, mình bình tĩnh”** — cho thấy đây là một lời **động viên, an ủi chính mình hoặc ai đó đang trong trạng thái kích động, sợ hãi, hoặc khóc lóc**.
+  
+- **Giọng nói**: Có thể là giọng nữ, **nhanh, hơi nghẹn ngào, run rẩy**, thể hiện sự **căng thẳng, lo lắng, hoặc đang cố kiềm chế cảm xúc**. Có thể người nói đang **khóc hoặc sắp khóc**, hoặc đang **trong cơn hoảng loạn** và cố gắng tự trấn tĩnh.
+
+- **Âm thanh môi trường**: Không có âm thanh nền rõ ràng (không có tiếng động, nhạc, tiếng ồn giao thông...), cho thấy đây có thể là **ghi âm trong phòng kín, hoặc ghi âm bằng điện thoại khi người nói đang ở một mình hoặc trong không gian riêng tư**.
+
+- **Tác dụng cảm xúc**: Âm thanh này **gây ấn tượng mạnh về sự xúc động, lo lắng, và nỗ lực tự an ủi**. Người nghe có thể cảm nhận được sự **bồn chồn, yếu đuối, nhưng cũng có chút kiên cường** trong lời nói.
+
+👉 **Tóm lại**: Đây là **âm thanh của một người đang cố gắng bình tĩnh lại bản thân trong trạng thái cảm xúc mạnh (có thể là sợ hãi, buồn bã, hoặc hoảng loạn)**, với giọng nói run rẩy, lặp lại lời tự an ủi, trong môi trường yên tĩnh, không có âm thanh nền. Âm thanh mang tính **cá nhân, chân thật, và đầy cảm xúc**.
+
+Nếu bạn đang phân tích để sử dụng trong phim, game, hoặc sản phẩm âm thanh, đây là một đoạn **âm thanh cảm xúc rất hữu ích để thể hiện sự căng thẳng, lo âu, hoặc quá trình tự trấn tĩnh**.","Đây là một đoạn ghi âm tiếng Việt với nội dung ""mình ơi mình ơi mình ơi mình mình hơn mình tỉnh lại đi mình ơi mình hơn mình mình tỉnh mình ơi"".","Âm thanh này ghi lại tiếng một người phụ nữ đang la hét, khóc lóc và van xin trong trạng thái hoảng loạn tột độ.
+
+Cụ thể:
+*   **Giọng nói:** Giọng cao, run rẩy, nghẹn ngào và đầy tuyệt vọng. Người nói liên tục lặp đi lặp lại cụm từ ""Mình ơi!"" như một lời cầu cứu.
+*   **Nội dung:** Cô ấy cố gắng trấn an ai đó bằng cách nói ""Mình ơi bình tĩnh lại đi mình ơi"" và ""Mình ơi bình tĩnh"", cho thấy tình huống có vẻ rất nguy hiểm hoặc đau thương.
+*   **Không khí:** Âm thanh tạo ra một cảm giác căng thẳng, khẩn cấp và bi kịch. Có thể đây là cảnh một người đang cố gắng vực dậy hoặc an ủi một người khác vừa trải qua cú sốc lớn hoặc tai nạn.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 48.397761928s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}"
+12378014,53,UCrbJ-zKXRasBqf1VQTDYiqg_hexKC98U3KY-00119_pseu-daukho_sub01268272-01442843_t01268272-01276000_00000,audio/260630_emo_2/Bac/hexKC98U3KY_01268272_01442843/hexKC98U3KY_01268272_01442843_01268272_01442843/UCrbJ-zKXRasBqf1VQTDYiqg_hexKC98U3KY-00119_pseu-daukho_sub01268272-01442843_t01268272-01276000_00000.wav,"{ ""giới tính"": ""nam"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""sợ hãi"", ""cảm xúc phụ"": ""sợ hãi"", ""note"": """"}",2,0,12100.0,2026-07-07 11:47:46,,,,,7.73,12014,"{
+  ""giới tính"": ""nam"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Sợ hãi"",
+  ""cảm xúc phụ"": ""Sợ hãi"",
+  ""note"": """"
+}",2026-07-07 09:24:17,2026-07-07 11:47:46,,0.0,,0,,,,,"Đây là một đoạn âm thanh hỗn loạn và đầy kịch tính, mô tả cảnh một người đang trong trạng thái hoảng sợ tột độ.
+
+Có thể mô tả chi tiết như sau:
+
+*   **Âm thanh chính:** Là giọng của một người đàn ông la hét thất thanh với cường độ rất lớn.
+*   **Cảm xúc:** Giọng nói thể hiện sự kinh hoàng, hoảng loạn và tuyệt vọng. Người này liên tục kêu lên những tiếng ""Má!"", ""Mẹ!"" nghe như tiếng khóc thét.
+*   **Nội dung:** Ngoài những tiếng kêu cứu, có thể nghe thấy người này nói nhanh và gấp gáp bằng tiếng Việt với nội dung đại loại là: ""Đừng có đi theo tao... tội nghiệp nó... đừng có lo cho tao...""
+*   **Bối cảnh:** Âm thanh này gợi lên hình ảnh một nhân vật đang bị truy đuổi hoặc đối mặt với một mối nguy hiểm chết người, khiến họ mất hết bình tĩnh và chỉ biết kêu cứu trong vô vọng.",,Đây là một đoạn ghi âm có chứa tiếng kêu của một người phụ nữ và tiếng hét của một người đàn ông.,"Âm thanh trong đoạn ghi âm này là một **cảnh quay hoặc ghi âm thực tế (real-life audio)**, có thể là từ một **video hài hước, phim ngắn, hoặc tình huống đời thường** — đặc biệt là một **cảnh “chạy trốn” hoặc “đuổi theo”** với sự hoảng loạn và hài hước.
+
+---
+
+### **Mô tả chi tiết âm thanh:**
+
+#### 1. **Tiếng la hét, kêu gào (có thể là tiếng người hoặc tiếng vật nuôi):**
+- Có tiếng **“Aaaaaa!”** kéo dài, rất **hoảng loạn, sợ hãi hoặc vui vẻ quá mức** — có thể là tiếng người đang chạy trốn hoặc bị dọa.
+- Tiếng này có **độ vang nhẹ**, cho thấy không ghi âm trong phòng kín, có thể là ngoài trời hoặc không gian mở.
+
+#### 2. **Tiếng “Mà, mà, mà...” (lặp lại):**
+- Đây là **tiếng lặp lại một cách lơ đãng, ngây thơ hoặc hoảng loạn**, có thể là:
+  - Một **người đang nói “mà” để nhấn mạnh điều gì đó** (ví dụ: “Mà đừng có làm thế!”).
+  - Hoặc **một con vật (như mèo, chó) kêu “mèo mèo” hoặc “màu màu”** — nhưng cách phát âm rất giống tiếng người.
+  - Có thể là **một phần của lời thoại hài hước**, dùng để tạo hiệu ứng “lặp lại” cho vui.
+
+#### 3. **Tiếng nói tiếng Việt (có dấu hiệu giọng miền Nam):**
+- “**Đừng có thế, đừng có làm thế, đừng có lâu, tôi theo mà!**”
+  - Đây là **lời thoại rõ ràng, có ngữ điệu gấp gáp, hoảng hốt hoặc năn nỉ**.
+  - Câu này cho thấy **một người đang cố gắng đuổi theo ai đó hoặc vật gì đó**, nhưng bị ngăn cản hoặc bị “trốn thoát”.
+  - Câu nói mang tính **hài hước, kịch tính, có thể là trong một tình huống “truy đuổi” hoặc “đuổi theo” trong phim hài hoặc video mạng xã hội**.
+
+---
+
+### **Phân tích ngữ cảnh:**
+
+- **Có thể là một cảnh quay hài hước**: Một người đang cố đuổi theo ai đó (hoặc một con vật) nhưng bị ngăn cản, hoặc bị “trốn thoát”.
+- **Có thể là một video “chạy trốn” hoặc “truy đuổi”** — kiểu như “chạy theo mèo”, “chạy theo con chó”, hoặc “chạy theo người yêu”, nhưng với giọng điệu hài hước, có thể là “chạy theo một cái gì đó đáng sợ”.
+- **Có thể là một cảnh quay “tự nhiên” trong đời sống**, nhưng được dựng lại để tạo hiệu ứng hài hước — ví dụ: một người đang chạy trốn một con vật, hoặc một người đang cố “chạy theo” ai đó nhưng bị từ chối.
+
+---
+
+### **Tóm lại:**
+
+> Đây là một **đoạn âm thanh hài hước, kịch tính, có thể là từ một video ngắn, phim hài hoặc tình huống đời thường được dựng lại**. Nó bao gồm **tiếng la hét hoảng loạn, tiếng “mà, mà, mà” lặp lại, và lời thoại tiếng Việt có dấu hiệu miền Nam với giọng điệu gấp gáp, năn nỉ hoặc hoảng hốt** — tất cả tạo nên một **khung cảnh “chạy trốn” hoặc “đuổi theo” đầy hài hước và kịch tính**.
+
+---
+
+### **Gợi ý thêm:**
+Nếu bạn đang tìm kiếm **nguồn gốc của đoạn âm thanh này**, có thể đây là một **video viral trên TikTok, Facebook, hoặc YouTube** — đặc biệt là các video “chạy theo mèo”, “chạy theo chó”, hoặc “chạy theo người yêu” với hiệu ứng hài hước.
+
+---
+
+Nếu bạn có thêm thông tin (ví dụ: video nào, ai nói, bối cảnh), mình có thể giúp phân tích sâu hơn!",Đây là một đoạn ghi âm có chứa tiếng kêu của một người phụ nữ và tiếng hét của một người đàn ông.,"Âm thanh này là một đoạn hội thoại ngắn trong phim hoặc chương trình truyền hình, có tính chất kịch tính và hài hước.
+
+Cụ thể:
+*   **Giọng nói:** Có một người nam đang la hét với giọng điệu cực kỳ hoảng loạn, đau khổ và tuyệt vọng. Anh ta liên tục kêu lên ""Mẹ ơi! Mẹ ơi!"". Sau đó, anh ta cố gắng giải thích bằng tiếng Quảng Đông rằng đừng kéo mình đi theo vì chân mình bị thương.
+*   **Nhạc nền:** Đi kèm với tiếng la hét là một bản nhạc nền đầy kịch tính, tạo thêm không khí căng thẳng và bi hài cho tình huống.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 48.192699702s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}"
+12337009,53,UC2zIWD1MLf9gY2MZnTzmqAA_beSQ-nUDOSw-00736_pseu-haohung_sub05660024-05741345_t05685033-05701030_00003,audio/260630_emo_1/Nam/beSQ-nUDOSw_05660024_05820826/beSQ-nUDOSw_05660024_05820826_05660024_05741345/UC2zIWD1MLf9gY2MZnTzmqAA_beSQ-nUDOSw-00736_pseu-haohung_sub05660024-05741345_t05685033-05701030_00003.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""kể chuyện – nội dung sáng tạo"", ""cảm xúc chính"": ""trung tính"", ""cảm xúc phụ"": ""không có"", ""note"": """"}",2,0,12089.0,2026-07-02 04:45:35,,,,,16.0,11981,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Kể chuyện – Nội dung sáng tạo"",
+  ""cảm xúc chính"": ""Trung tính"",
+  ""cảm xúc phụ"": ""không có"",
+  ""note"": """"
+}",2026-07-02 01:53:47,2026-07-02 04:45:35,,0.0,,0,,,,,"Đây là âm thanh của một đoạn hài kịch độc thoại (stand-up comedy) hoặc một tiểu phẩm hài được trình diễn trước khán giả.
+
+**Mô tả chi tiết:**
+
+*   **Người nói:** Một phụ nữ với giọng nói rất biểu cảm, cao và nhanh. Cô ấy đang kể một câu chuyện hài hước với phong cách cường điệu hóa để gây cười.
+*   **Nội dung:** Người phụ nữ đang than thở một cách hài hước về việc chuẩn bị đồ đi ""tán"" (một từ lóng có thể hiểu là đi chơi, đi hẹn hò hoặc mua sắm). Cô ấy phàn nàn rằng mùa này ít đồ quá và phải tìm kiếm rất vất vả (""mười cái chợ mới ra được cái kẹp để tán""). Cách dùng từ và ngữ điệu tạo nên sự buồn cười.
+*   **Bối cảnh:** Có thể nghe thấy tiếng cười lớn của khán giả ở phía sau, đặc biệt là vào cuối đoạn khi cô ấy đưa ra câu kết (""punchline""). Điều này khẳng định đây là một buổi biểu diễn trực tiếp.
+*   **Cảm xúc chung:** Hài hước, vui nhộn, sôi động và mang tính giải trí cao.",,Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng cười và tiếng cười.,"Âm thanh trong đoạn ghi âm này là **giọng nói của một người phụ nữ nói tiếng Việt Nam, với giọng miền Nam, rất sôi nổi, hào hứng và có phần “chất lừ” hoặc “chất chơi”**, như đang kể chuyện hoặc chia sẻ một tình huống hài hước, có thể là trong một cuộc trò chuyện thân mật hoặc livestream.
+
+### Đặc điểm âm thanh:
+
+- **Giọng nói**: Nữ, có thể ở độ tuổi trung niên hoặc lớn tuổi, giọng **rất rõ ràng, có chất “nói nhanh, nói mạnh, nói đầy cảm xúc”**.
+- **Ngữ điệu**: **Rất biểu cảm, có nhiều dấu chấm than, lặp lại từ ngữ, nhấn mạnh cảm xúc** — ví dụ: “**Ủa trời ơi**”, “**má ơi**”, “**má ơi**”, “**má ơi**” — cho thấy sự ngạc nhiên, kinh ngạc, hoặc hài hước.
+- **Tốc độ nói**: **Nhanh, sôi nổi, có phần “chạy” theo cảm xúc**, không chậm rãi, không trang trọng — rất tự nhiên, gần gũi như đang nói chuyện với bạn bè.
+- **Ngữ cảnh**: Có vẻ như đang **kể lại một trải nghiệm mua sắm Tết (hoặc dịp lễ) rất vất vả, khó khăn, nhưng lại có chút hài hước, châm biếm** — ví dụ: “**con đi mua sắm đồ tang rồi**”, “**mua tang lề nó may ít đồ quá chừng luôn**”, “**con tìm mười cái chợ mới ra được cái kẹp để tang**” — tất cả đều mang tính **châm biếm, hài hước, có thể là để “chọc” ai đó hoặc tự châm biếm bản thân**.
+- **Âm thanh nền**: Không có nhạc nền, không có hiệu ứng âm thanh, chỉ có **giọng nói thu âm trực tiếp** — có thể là từ điện thoại hoặc máy ghi âm cầm tay.
+- **Chất lượng âm thanh**: **Chất lượng trung bình, có thể có chút nhiễu, tiếng vọng nhẹ hoặc tiếng ồn nền nhỏ**, không phải là bản thu âm chuyên nghiệp, mà là **ghi âm đời thường, tự nhiên**.
+
+### Tóm lại:
+
+> Đây là một đoạn **giọng nói tự nhiên, đầy cảm xúc, hài hước, có chất “chất chơi” của người miền Nam Việt Nam**, đang kể một câu chuyện mua sắm Tết (hoặc dịp lễ) rất vất vả, khó khăn, nhưng lại được kể một cách **hài hước, châm biếm, có phần “chất lừ”**, như thể đang “chọc” ai đó hoặc tự châm biếm bản thân. Âm thanh mang đậm chất **giao tiếp đời thường, gần gũi, không trang trọng, có thể là từ livestream, video clip, hoặc ghi âm cá nhân**.
+
+Nếu bạn đang muốn mô tả âm thanh này cho mục đích phân tích, chuyển đổi văn bản, hoặc tạo phụ đề — thì đây là một đoạn **giọng nói tự nhiên, đầy cảm xúc, mang tính kể chuyện hài hước, có dấu hiệu của văn hóa giao tiếp miền Nam Việt Nam**.",Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng cười và tiếng cười.,"Đoạn âm thanh này là một trích đoạn hài hước từ một buổi biểu diễn trực tiếp, có thể là một chương trình ti vi hoặc kịch nói.
+
+**Tóm tắt:**
+Một người phụ nữ đang kể một câu chuyện với giọng điệu rất hào hứng, nhanh và đầy cảm xúc. Cô ấy kể về việc chuẩn bị mua sắm đồ tang lễ cho cha mình trong khi ông vẫn còn nằm liệt giường. Câu chuyện của cô mang tính chất cường điệu hóa để gây cười, đặc biệt là ở chi tiết phải tìm đến 10 cửa hàng mới mua được một chiếc kẹp tóc để dùng trong đám tang.
+
+**Chi tiết âm thanh:**
+*   **Giọng nói:** Giọng nữ, cao vút, nói rất nhanh và nhấn nhá, tạo nên một giai điệu vui nhộn.
+*   **Tiếng cười khán giả:** Có những tràng cười lớn vang lên từ khán giả ngay sau những câu thoại gây cười nhất (ví dụ: ""...mua ít đồ quá chừng luôn"" và ""...mười cái chợ mới ra được cái kẹp để tang đi""). Điều này khẳng định đây là một màn trình diễn hài trước một khán giả đông đảo.
+*   **Không khí:** Không khí rất sôi động, vui vẻ và mang tính giải trí cao.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 47.97723292s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}"
+12315062,53,UCzwTc2-e1U61XGCxB14_rUA_dPzj-TPgM44-00884_pseu-haohung_sub6502-7-6563-0_t6541-9-6547-3_00008,audio/260626_emo_2/Nam/dPzj-TPgM44_6502-7_6563-0/dPzj-TPgM44_6502-7_6563-0_6502-7_6563-0/UCzwTc2-e1U61XGCxB14_rUA_dPzj-TPgM44-00884_pseu-haohung_sub6502-7-6563-0_t6541-9-6547-3_00008.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""trung tính"", ""cảm xúc phụ"": ""trung tính"", ""note"": """"}",2,0,12100.0,2026-07-01 09:06:48,,,,,5.4,12014,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Trung tính"",
+  ""cảm xúc phụ"": ""Trung tính"",
+  ""note"": """"
+}",2026-06-30 09:53:43,2026-07-01 09:06:48,,0.0,,0,,,,,"Đây là âm thanh của một đoạn hội thoại ngắn bằng tiếng Việt, cụ thể như sau:
+
+*   **Người nói:** Một giọng nữ trẻ, trong trẻo.
+*   **Nội dung:** Người nói đang khen ngợi giọng hát của một người phụ nữ khác mà cô ấy đã từng nghe. Cô ấy nói rằng đã nghe chị ấy hát ở ""vũ trường Dịu Dàng"" và ấn tượng đến mức ""nghe một lần rồi không quên nổi"".
+*   **Cảm xúc:** Giọng nói thể hiện sự ngưỡng mộ, chân thành và vui vẻ. Điều này được nhấn mạnh bởi tiếng cười nhẹ ở cuối câu.",,"Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu vui vẻ và hài hước, có thể đang trò chuyện hoặc kể một câu chuyện vui.","Âm thanh trong đoạn này là **giọng nói của một người phụ nữ trẻ**, nói bằng tiếng Việt, với giọng **mềm mại, nhẹ nhàng, và mang chút cảm xúc ngưỡng mộ hoặc trìu mến**. Cô ấy đang **kể lại một trải nghiệm cá nhân** — cụ thể là **nghe một người chị hát ở vũ trường**, và nhấn mạnh rằng **“nghe một lần rồi không quên nổi”**, cho thấy sự ấn tượng sâu sắc.
+
+**Tính chất âm thanh:**
+- **Giọng nói**: Trẻ, trong trẻo, có thể hơi có chút “nghẹn ngào” hoặc “thả thính” nhẹ nhàng, tạo cảm giác gần gũi, thân mật.
+- **Ngữ điệu**: Dễ thương, có chút hào hứng, thể hiện sự ngưỡng mộ.
+- **Âm thanh nền**: Không có nhạc nền hay tiếng ồn, chỉ là giọng nói thuần túy — có thể là ghi âm hoặc nói trực tiếp trong môi trường yên tĩnh.
+- **Có thể có tiếng cười nhẹ** (dấu hiệu “*haha*” ở cuối câu) — cho thấy sự vui vẻ, thoải mái khi kể chuyện.
+
+**Tóm lại**, đây là một đoạn **giọng nói tự nhiên, dễ thương, mang tính kể chuyện cá nhân**, với cảm xúc tích cực và sự ngưỡng mộ, được ghi lại trong môi trường yên tĩnh, không có nhạc hay tiếng ồn nền.
+
+Nếu bạn đang mô tả để dùng cho mục đích sản xuất âm thanh, quảng cáo, hoặc làm nhạc nền — thì đây là một đoạn **giọng nói “người thật”, có cảm xúc, dễ gây thiện cảm**, rất phù hợp để dùng trong các video ngắn, quảng cáo dịch vụ giải trí, hoặc làm nhạc nền nhẹ nhàng, lãng mạn.","Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu vui vẻ và hài hước, có thể đang trò chuyện hoặc kể một câu chuyện vui.","Đoạn âm thanh này là một đoạn hội thoại ngắn giữa hai người phụ nữ bằng tiếng Việt.
+
+*   **Nội dung:** Một người phụ nữ đang nói chuyện với chị gái của mình, bày tỏ rằng cô đã từng nghe chị ấy hát ở vũ trường và ấn tượng đến mức không thể nào quên được.
+*   **Giọng nói:** Giọng nói của người nói rất nhẹ nhàng, trong trẻo và mang vẻ ngưỡng mộ, khen ngợi.
+*   **Không khí:** Không khí chung của đoạn audio rất vui vẻ, thân mật và tươi sáng.
+*   **Tiếng cười:** Cuối cùng là tiếng cười khúc khích nhẹ nhàng của người nói, làm tăng thêm cảm giác vui tươi và gần gũi cho cuộc trò chuyện.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 47.807555565s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}"
+12306555,53,UCh_zF2FsiCflCPgYDudtcqg_x-OwkNfkrxA-00085_pseu-haohung_sub446-0-505-6_t491-2-498-4_00008,audio/260626_emo_2/Bac/x-OwkNfkrxA_368-3_505-6/x-OwkNfkrxA_368-3_505-6_446-0_505-6/UCh_zF2FsiCflCPgYDudtcqg_x-OwkNfkrxA-00085_pseu-haohung_sub446-0-505-6_t491-2-498-4_00008.wav,"{ ""giới tính"": ""nam"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""tức giận"", ""cảm xúc phụ"": ""khó chịu"", ""note"": """"}",2,0,11869.0,2026-06-29 21:49:15,,,,,7.19,11724,"{
+  ""giới tính"": ""nam"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Tức giận"",
+  ""cảm xúc phụ"": ""Khó chịu"",
+  ""note"": """"
+}",2026-06-26 22:40:59,2026-06-29 21:49:15,,0.0,,0,,,,,"Đây là âm thanh ghi lại giọng nói của một người đàn ông.
+
+Anh ấy đang nói với giọng điệu bình tĩnh, có phần như đang tự nhủ hoặc động viên bản thân. Nội dung câu nói là: ""Mọi người cứ cười đi. Có cái câu nào nói là cái người cười cuối cùng mới là quan trọng. Cái người cười cuối cùng mới là quan trọng.""
+
+Câu nói này mang ý nghĩa khẳng định rằng chiến thắng thực sự thuộc về người kiên trì đến phút cuối cùng, bất chấp những lời chế giễu hay thách thức trước đó.",,Đây là một đoạn ghi âm dài với nhiều tiếng động khác nhau như tiếng chim hót và tiếng người nói.,"Âm thanh trong đoạn ghi âm này là **giọng nói của một người đàn ông**, nói bằng tiếng Việt, với giọng điệu **thân mật, gần gũi, có phần hài hước hoặc châm biếm**. Người nói đang **nói về việc “cười”**, và lặp lại câu: *“người cười cuối cùng mới là quan trọng”* — một cách diễn đạt mang tính **trào phúng hoặc triết lý vui vẻ**, có thể dùng để kết thúc một cuộc tranh luận, hoặc châm biếm một tình huống.
+
+**Đặc điểm âm thanh:**
+
+- **Giọng nói**: Nam, có thể ở độ tuổi trung niên hoặc trẻ trung, giọng ấm, rõ ràng, không bị nhiễu.
+- **Tốc độ**: Trung bình, có sự nhấn mạnh vào từ “cuối cùng” và “quan trọng”.
+- **Ngữ điệu**: Có vẻ như đang **nói chuyện phiếm, kể chuyện hoặc chia sẻ một quan điểm cá nhân**, có thể trong bối cảnh giao tiếp xã hội hoặc video ngắn.
+- **Âm thanh nền**: Không có nhạc nền, không có tiếng ồn môi trường rõ rệt — có thể ghi âm trong phòng hoặc môi trường yên tĩnh.
+- **Cấu trúc**: Lặp lại câu để nhấn mạnh, tạo hiệu ứng hài hước hoặc gây ấn tượng.
+
+**Tóm lại**, đây là một đoạn **âm thanh nói chuyện tự nhiên, mang tính chất hài hước hoặc triết lý ngắn gọn**, được ghi lại trong điều kiện âm thanh sạch, không có nhiễu, với giọng nam nói chậm rãi, nhấn mạnh vào thông điệp “người cười cuối cùng mới là quan trọng”.
+
+Đoạn này có thể xuất hiện trong **video mạng xã hội, podcast ngắn, hoặc đoạn chia sẻ cảm xúc** — thường được dùng để kết thúc một câu chuyện hoặc tạo hiệu ứng “đánh dấu” cho một quan điểm.",Đây là một đoạn ghi âm dài với nhiều tiếng động khác nhau như tiếng chim hót và tiếng người nói.,"Đoạn âm thanh này là một đoạn ghi âm ngắn, có chất lượng trung bình đến khá, với nội dung chính là lời nói của một người đàn ông.
+
+Dưới đây là mô tả chi tiết:
+
+*   **Nội dung:** Một người đàn ông đang nói chuyện bằng tiếng Việt với giọng điệu vui vẻ, khích lệ và hơi đùa cợt. Anh ấy khuyên mọi người hãy cười và nhắc lại câu nói ""cái người cười cuối cùng mới là quan trọng"".
+*   **Âm thanh nền:** Có thể nghe thấy tiếng chim hót ríu rít ở phía sau, tạo cảm giác như cảnh quay được thực hiện ngoài trời hoặc gần cửa sổ vào ban ngày.
+*   **Chất lượng âm thanh:** Giọng nói của người nói rất rõ ràng và chiếm vị trí trung tâm. Âm thanh tổng thể khá tự nhiên, không có nhiều hiệu ứng xử lý đặc biệt.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 47.643940375s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}"
+12331411,53,UCieqV5IA9WTBcKtEILmE2jg_9O654cE9iDE-00143_pseu-tucgian_sub01155395-01218102_t01198004-01204028_00007,audio/260630_emo_2/Bac/9O654cE9iDE_01155395_01218102/9O654cE9iDE_01155395_01218102_01155395_01218102/UCieqV5IA9WTBcKtEILmE2jg_9O654cE9iDE-00143_pseu-tucgian_sub01155395-01218102_t01198004-01204028_00007.wav,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Tức giận"",
+  ""cảm xúc phụ"": ""Khó chịu"",
+  ""note"": """"
+}",4,0,,2026-07-01 11:21:58,,,,,6.02,11759,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Tức giận"",
+  ""cảm xúc phụ"": ""Khó chịu"",
+  ""note"": """"
+}",2026-07-01 11:21:37,,,0.0,,0,,,,,"Đây là âm thanh của một cuộc cãi vã hoặc một lời mắng mỏ gay gắt.
+
+Cụ thể:
+*   **Người nói:** Một người phụ nữ với giọng điệu rất lớn, đanh đá và giận dữ.
+*   **Nội dung:** Cô ta đang quát nạt và ra lệnh cho một người khác (có vẻ là cấp dưới), tỏ thái độ khinh thường khi gọi người đó là ""đồ nhà quê"".
+*   **Bối cảnh:** Có thể đây là một đoạn hội thoại trong phim truyền hình hoặc một vở kịch, với nhạc nền kịch tính để tăng thêm sự căng thẳng.",,Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu tức giận và có thể đang trong tình trạng căng thẳng hoặc tức giận.,"Âm thanh trong đoạn này là **giọng nói của một người phụ nữ**, có vẻ **giận dữ, bực bội và ra lệnh một cách cứng rắn**. Cô ấy đang nói với ai đó (có thể là nhân viên, người thân hoặc người làm việc dưới quyền), với giọng điệu **đe dọa, không cho phép phản đối** (“cãi không?”, “tôi bảo cô làm thì cô phải làm”).
+
+**Đặc điểm âm thanh:**
+
+- **Giọng cao, sắc, có phần gắt gỏng**, thể hiện sự nóng giận.
+- **Ngữ điệu nhấn mạnh, dứt khoát**, đặc biệt ở các cụm như “tôi bảo cô làm thì cô phải làm”, “cãi không?”, “vào đây làm việc”.
+- **Có sự lặp lại và nhấn mạnh** để tăng tính áp lực: “cãi không?”, “cái gì mà cãi?”, “vào đây làm việc”.
+- **Ngữ cảnh mang tính chất áp đặt, không cho phép tranh luận**, có thể là trong môi trường làm việc hoặc gia đình với mối quan hệ không cân bằng quyền lực.
+- **Không có âm thanh nền** — chỉ là giọng nói thuần túy, không có nhạc, tiếng động vật hay hiệu ứng âm thanh khác.
+
+**Tóm lại:** Đây là một đoạn **giọng nói giận dữ, ra lệnh, không cho phép phản đối**, mang tính chất **thể hiện quyền lực và sự bực bội** — có thể là trong bối cảnh công việc hoặc gia đình, với sự thiếu tôn trọng đối phương.
+
+Nếu bạn cần mô tả theo góc độ kỹ thuật (tần số, độ lớn, thời gian...) hoặc theo cảm xúc (giận dữ, áp lực, kiêu ngạo...), mình có thể phân tích sâu hơn!",Đây là một đoạn ghi âm của một người phụ nữ nói tiếng Việt với giọng điệu tức giận và có thể đang trong tình trạng căng thẳng hoặc tức giận.,"Đoạn âm thanh này là một cuộc đối thoại gay gắt, thể hiện sự tức giận và hạ thấp người khác của một người phụ nữ.
+
+Cụ thể:
+
+*   **Giọng nói:** Là giọng một người phụ nữ, với ngữ điệu lớn, gay gắt và đầy uy quyền. Cô ấy đang mắng mỏ hoặc ra lệnh cho ai đó.
+*   **Nội dung:** Người phụ nữ này tỏ ra rất khó chịu và coi thường. Cô ấy dùng những câu như ""Tôi bảo cô làm thì cô phải làm"", ""Ở đâu có đồ nhà quê"" để thể hiện sự khinh bỉ xuất thân của người nghe. Lời nói cuối cùng ""lại còn đanh đá như thế"" là một lời chửi rủa, ám chỉ người kia ăn nói cộc lốc, thiếu lễ độ.
+*   **Không khí:** Âm thanh tạo ra một bầu không khí căng thẳng, ngột ngạt và mang tính chất bắt nạt, áp đặt hoàn toàn từ phía người nói.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 47.481182895s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}"
+12305578,53,UCieqV5IA9WTBcKtEILmE2jg_cuyccvbvrrQ-00139_pseu-hanhphuc_sub1348-5-1410-8_t1402-0-1410-8_00010,audio/260626_emo_2/Bac/cuyccvbvrrQ_1348-5_1410-8/cuyccvbvrrQ_1348-5_1410-8_1348-5_1410-8/UCieqV5IA9WTBcKtEILmE2jg_cuyccvbvrrQ-00139_pseu-hanhphuc_sub1348-5-1410-8_t1402-0-1410-8_00010.wav,"{ ""giới tính"": ""nam"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""bắc"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""đau khổ"", ""cảm xúc phụ"": ""hạnh phúc"", ""note"": """"}",2,0,11900.0,2026-06-30 10:21:35,,,,,8.79,11816,"{
+  ""giới tính"": ""nam"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Bắc"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Đau khổ"",
+  ""cảm xúc phụ"": ""Hạnh phúc"",
+  ""note"": """"
+}",2026-06-26 20:40:15,2026-06-30 10:21:35,,0.0,,0,,,,,"Đây là một đoạn âm thanh đầy cảm xúc và bi kịch, có thể được mô tả như sau:
+
+**Nội dung lời thoại:**
+Một người đàn ông lớn tuổi đang nói chuyện với một người trẻ hơn (có lẽ là con trai hoặc con gái). Lời thoại của ông nghẹn ngào và đứt quãng vì xúc động:
+*   Ông bày tỏ sự bất lực của mình: ""...không giúp được gì được con.""
+*   Sau đó là một lời an ủi đầy hy vọng nhưng cũng đượm buồn: ""Thế nhưng con sẽ được hãnh diện với mọi người con ạ.""
+*   Cuối cùng, ông quay sang cảm ơn một người thứ ba (được gọi là ""cậu""): ""Cảm ơn cậu. Đã yêu thương con gái tôi.""
+
+**Giọng điệu và Cảm xúc:**
+*   **Người nói:** Giọng của người đàn ông rất run rẩy, nghẹn ngào và gần như khóc. Ông cố gắng kìm nén cảm xúc nhưng không thể, tạo nên một bầu không khí vô cùng đau lòng và xúc động.
+*   **Âm nhạc nền:** Có một bản nhạc piano buồn, chậm rãi chơi ở phía sau, càng làm tăng thêm sự bi thương và kịch tính cho cảnh tượng.
+
+**Bối cảnh suy đoán:**
+Đoạn hội thoại này gợi lên hình ảnh một người cha nghèo khó, không thể chu cấp tốt cho con cái, nhưng lại phải chứng kiến con mình bước vào một hoàn cảnh mới (có thể là một cuộc hôn nhân hoặc một mối quan hệ) mà ông cho là sẽ mang lại vinh quang (""hãnh diện"") cho con. Lời cảm ơn cuối cùng dành cho ""cậu"" đã yêu thương con gái ông cho thấy đây có thể là một cuộc chia tay đầy nước mắt, nơi người cha giao phó đứa con gái yêu quý của mình cho một người khác trong sự bất lực và biết ơn xen lẫn.",,Đây là một đoạn ghi âm của một người đàn ông nói tiếng Việt với giọng điệu và ngữ cảnh không rõ ràng.,"Âm thanh trong đoạn ghi âm này là **giọng nói của một người đàn ông**, có vẻ như đang **nói chuyện với một đứa trẻ** (có thể là con trai hoặc con gái) trong một **không khí xúc động, đầy tình cảm và hơi ngậm ngùi**.
+
+### Chi tiết âm thanh:
+
+- **Giọng nói**: Nam giới, giọng trầm, có thể là người lớn tuổi hoặc đang nói với sự chân thành, nhẹ nhàng. Có dấu hiệu **nghẹn ngào, xúc động**, như thể đang cố gắng kìm nén nước mắt hoặc cảm xúc.
+  
+- **Ngữ điệu**: Chậm rãi, đầy tình cảm, có lúc hơi rung giọng — cho thấy sự **quan tâm sâu sắc, lo lắng, và cả sự hy vọng**. Câu nói mang tính **động viên, an ủi, hoặc chia sẻ**.
+
+- **Nội dung**: Người nói đang nói về việc **“không giúp được gì”** cho con, nhưng lại **mong con sẽ được “hãy diện” (có thể là “hãy thể hiện” hoặc “hãy tỏa sáng”) với mọi người**, và đặc biệt là **“cảm ơn cậu đã yêu thương con gái tôi”** — điều này cho thấy có thể đang nói về một mối quan hệ tình cảm (có thể là con gái của người nói và một người khác — có thể là bạn trai, người yêu, hoặc người thân).
+
+- **Chất lượng âm thanh**: Có thể là ghi âm bằng điện thoại hoặc thiết bị không chuyên nghiệp — có **tiếng ồn nền nhẹ**, không rõ ràng như thu âm studio. Có thể có **tiếng vọng nhẹ**, cho thấy không gian có thể là trong nhà hoặc nơi kín.
+
+- **Cảm xúc tổng thể**: **Ấm áp, xúc động, đầy tình cảm gia đình**, có chút **nỗi buồn nhẹ** hoặc **sự hy vọng lớn lao**. Người nói đang thể hiện sự **quan tâm sâu sắc và lòng biết ơn** với ai đó (người yêu con gái) và **mong con được hạnh phúc, được tôn trọng**.
+
+---
+
+### Tóm lại:
+> Đây là một đoạn ghi âm giọng nói của một người đàn ông, nói với con mình trong cảm xúc xúc động, nhẹ nhàng và đầy tình cảm. Giọng nói có vẻ nghẹn ngào, thể hiện sự lo lắng, hy vọng và biết ơn. Chất lượng âm thanh không cao, có thể là ghi âm tại gia đình. Nội dung mang tính động viên, chia sẻ và cảm ơn — có thể liên quan đến mối quan hệ tình cảm của con gái anh ấy.
+
+Nếu bạn cần phân tích thêm về ngữ cảnh, cảm xúc, hoặc cách diễn đạt, mình có thể giúp sâu hơn!",Đây là một đoạn ghi âm của một người đàn ông nói tiếng Việt với giọng điệu và ngữ cảnh không rõ ràng.,"Đoạn âm thanh này là một phân cảnh đầy cảm xúc trong một bộ phim hoặc chương trình truyền hình, có thể là một đoạn thoại kết thúc với sự động viên và tình cảm.
+
+**Tổng quan:**
+- **Âm lượng & Chất lượng:** Âm thanh được ghi lại rõ ràng, trung tâm ở giọng nói nam giới. Có nhạc nền nhẹ nhàng, mang tính chất cảm động, làm nổi bật không khí của câu chuyện.
+- **Không gian:** Không có tiếng ồn ngoài môi trường, cho thấy đây là một cảnh quay trong nhà hoặc phòng thu, tập trung hoàn toàn vào lời thoại.
+
+**Chi tiết về âm thanh:**
+
+1.  **Giọng nói:**
+    - Một người đàn ông lớn tuổi, giọng trầm ấm, mang nặng cảm xúc. Giọng nói run rẩy, nghẹn ngào, thể hiện sự xúc động sâu sắc.
+    - Anh ấy đang nói với một người khác (có thể là con trai), bày tỏ lòng biết ơn và mong muốn.
+
+2.  **Nội dung lời thoại (dịch nghĩa):**
+    - ""Con không giúp được gì cho con...""
+    - ""...nhưng con sẽ được hãnh diện với mọi người, con ạ.""
+    - ""Cảm ơn cậu đã yêu thương con gái tôi.""
+    - Lời nói này cho thấy người cha đang trao gửi niềm tin và sự tự hào cho con trai mình, đồng thời bày tỏ lòng biết ơn đối với người mà con trai mình yêu thương.
+
+3.  **Nhạc nền:**
+    - Nhạc nền là một bản piano chậm rãi, giai điệu buồn nhưng ấm áp. Nó đóng vai trò như một lớp đệm cảm xúc, khuếch đại sự chân thành và ý nghĩa của lời thoại.
+
+4.  **Tóm tắt:**
+    - Đây là một khoảnh khắc tinh tế và giàu cảm xúc, nơi một người cha thể hiện tình yêu thương và sự trân trọng dành cho con trai và người bạn đời tương lai của anh ấy. Âm thanh tạo nên một bầu không khí ấm áp, đượm tình người và gợi lên những suy nghĩ về gia đình, trách nhiệm và tình yêu.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 47.295926188s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}"
+12437973,53,UCrbJ-zKXRasBqf1VQTDYiqg_zc_fEhfHVTw-00090_pseu-trungtinh_sub01008076-01087523_t01013678-01021137_00001,audio/260703_emo_1/Nam/zc_fEhfHVTw_01008076_01087523/zc_fEhfHVTw_01008076_01087523_01008076_01087523/UCrbJ-zKXRasBqf1VQTDYiqg_zc_fEhfHVTw-00090_pseu-trungtinh_sub01008076-01087523_t01013678-01021137_00001.wav,"{ ""giới tính"": ""nữ"", ""độ tuổi"": ""người trưởng thành"", ""vùng miền giọng nói"": ""nam"", ""phân loại phong cách"": ""hội thoại – đời thường"", ""cảm xúc chính"": ""đau khổ"", ""cảm xúc phụ"": ""đau khổ"", ""note"": """"}",2,0,12079.0,2026-07-18 18:43:39,,,,,7.46,11951,"{
+  ""giới tính"": ""nữ"",
+  ""độ tuổi"": ""người trưởng thành"",
+  ""vùng miền giọng nói"": ""Nam"",
+  ""phân loại phong cách"": ""Hội thoại – Đời thường"",
+  ""cảm xúc chính"": ""Đau khổ"",
+  ""cảm xúc phụ"": ""Đau khổ"",
+  ""note"": """"
+}",2026-07-18 18:17:40,2026-07-18 18:43:39,,0.0,,0,,,,,"Đây là âm thanh của một người phụ nữ đang khóc nức nở và nói trong nước mắt.
+
+Giọng nói của cô ấy run rẩy, nghẹn ngào và đứt quãng do xúc động mạnh. Có thể nghe rõ tiếng hít thở gấp gáp và những tiếng nấc xen lẫn lời nói, tạo nên một không khí vô cùng đau khổ và bi lụy. Âm thanh này gợi lên hình ảnh một nhân vật đang trải qua nỗi đau tột cùng hoặc tuyệt vọng.",,Đây là một đoạn ghi âm của một người phụ nữ đang nói với giọng điệu buồn bã và cảm xúc.,"Âm thanh trong đoạn này là **giọng nói của một người phụ nữ**, có thể là **người trẻ hoặc trung niên**, đang **nói với giọng nhẹ nhàng, trầm lắng và đầy cảm xúc** — mang hơi hướng **trầm tư, xúc động hoặc thậm chí là hơi buồn bã**.
+
+Cụ thể:
+
+- **Giọng nói**: Có thể là giọng Việt Nam, phát âm rõ ràng, không vội vã, mang tính **truyền cảm**, như đang **chia sẻ một điều sâu sắc hoặc tâm tình**.
+- **Ngữ điệu**: Dường như **chậm rãi, có chút ngập ngừng hoặc nhấn nhá ở những từ quan trọng** — ví dụ như “xứng đáng”, “trao thân gửi phận”, “cả cuộc đời” — cho thấy sự **trân trọng, nghiêm túc và đầy ý nghĩa**.
+- **Cảm xúc**: Gợi lên cảm giác **tình cảm sâu sắc, có thể là tình yêu, sự hy sinh, hoặc sự trao gửi niềm tin tuyệt đối** — như một lời **cam kết, lời hứa, hoặc lời tâm tình**.
+- **Không có âm thanh nền**: Không có nhạc, không có tiếng ồn, không có hiệu ứng — chỉ là **giọng nói đơn lẻ**, khiến người nghe tập trung vào **nội dung và cảm xúc** của lời nói.
+
+👉 **Tóm lại**: Đây là một đoạn **giọng nói nữ, trầm ấm, đầy cảm xúc, mang tính chất tâm tình hoặc tuyên thệ**, được ghi lại trong môi trường yên tĩnh, có thể là một cảnh quay phim, một đoạn thoại trong truyện, hoặc một lời chia sẻ cá nhân sâu sắc.
+
+Nếu bạn đang nghe đoạn này trong một bộ phim hoặc video, thì đây có thể là một **khoảnh khắc cảm xúc đỉnh cao**, nơi nhân vật nữ đang **trao gửi tình cảm sâu sắc và trọn vẹn nhất của mình** — một khoảnh khắc “định mệnh” hoặc “trọn đời”.
+
+---
+
+Nếu bạn muốn mô tả thêm về **giọng nói cụ thể** (ví dụ: giọng miền Bắc, miền Nam, giọng trẻ, giọng già, giọng có chất giọng đặc trưng...), hoặc muốn **phân tích ngữ âm, ngữ điệu, hoặc ngữ cảnh sử dụng**, hãy cung cấp thêm thông tin nhé!",Đây là một đoạn ghi âm của một người phụ nữ đang nói với giọng điệu buồn bã và cảm xúc.,"Âm thanh này là một đoạn hội thoại ngắn bằng tiếng Việt, mang đậm cảm xúc và có chất lượng âm thanh rõ ràng. Dưới đây là mô tả chi tiết:
+
+*   **Nội dung:** Một người phụ nữ đang nói với giọng đầy xúc động, gần như nghẹn ngào hoặc khóc nức nở. Cô ấy nói về sự trong trắng và lòng chung thủy của con gái, dành trọn vẹn cho người mà họ tin là xứng đáng để trao gửi cả cuộc đời.
+    *   **Dịch nội dung:** ""Trinh tiết của người con gái chỉ dành cho người mà họ cảm thấy xứng đáng. Người mà họ sẽ trao thân gởi phận cho cả cuộc đời mình.""
+
+*   **Giọng nói:** Giọng nói thuộc về một phụ nữ trẻ, thể hiện sự buồn bã, day dứt và nghiêm túc. Cách phát âm rõ ràng nhưng bị ngắt quãng bởi những tiếng nấc, nhấn mạnh vào nỗi đau và sự chân thành trong lời nói.
+
+*   **Nhạc nền:** Có một bản nhạc nền nhẹ nhàng, chủ yếu là piano, tạo nên không khí bi thương, sâu lắng và phù hợp với tâm trạng của người nói. Âm nhạc đóng vai trò làm nền, tăng thêm phần kịch tính và cảm xúc cho câu chuyện.
+
+*   **Tổng thể:** Đoạn âm thanh này gợi lên một khung cảnh đầy cảm xúc, có thể là một phân cảnh trong một bộ phim truyền hình hay một vở kịch, nơi nhân vật đang thổ lộ những suy nghĩ sâu kín và đau lòng nhất của mình.","ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\nPlease retry in 47.11523768s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}"
